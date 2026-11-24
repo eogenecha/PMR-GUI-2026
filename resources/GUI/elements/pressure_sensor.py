@@ -1,0 +1,337 @@
+#---------------------------------------------------------------------------------------------------
+# Serial Class
+# The class used for communication and GUI with the Serial device. This is used as a base
+# class to which the specifics for each serial device is built apon
+#---------------------------------------------------------------------------------------------------
+
+#---------------------------------------------------------------------------------------------------
+# Imports
+#---------------------------------------------------------------------------------------------------
+# GUI Related
+import dearpygui.dearpygui as dpg
+
+# LabJack Library
+from labjack import ljm	
+
+# Utilities for multiprocessing and Logging
+from utilities.multiprocessing import MultiprocessPiping
+from utilities.log import ChildLogging
+
+# GUI Helpers
+import constants
+from resources.GUI import GUI_constants
+from resources.GUI.GUI_element import GUIElement, LimitDataDict, ReadoutsDict, PlotDataDict
+from resources.GUI.GUI_framework import GUIFramework
+
+from resources.GUI.elements.serial import SerialDevice, SerialCommandDict
+
+from typing import Callable, Any
+from collections import deque
+import serial
+import struct
+import crcmod
+
+import random
+
+class PressureSensor(SerialDevice):
+
+    """
+    CO2 Class Initialization
+    The class used for communication and GUI with the CO2 Meter Device.
+
+    Parameters
+    ----------
+    name : str
+        The name of the component, must be unique
+    COM_port : str
+        The COM Port that the Serial Device is Connected to
+    time_start : float
+        The timestamp at which is to be considered t=0 in the plots
+    MultiprocessingPipe : MultiprocessPiping
+        The Multiprocessing Pipe that handles all Pipe communication for this class
+    logger : ChildLogging
+        The logger to use to log the errors and information
+    printer : Callable
+        The print function to use to print the errors and information
+    device_number : int | None
+        The device number that the serial device uses in commmunications. This is only applicable to devices which communicate on multi device wires. Should be None if the device does not support a device number
+    num_CS : int
+        The number of checksum bits that the device uses
+    COM_baudrate : int
+        The baudrate of the serial communication with the Serial Device
+    COM_parity : str
+        The pairity of the serial communication with the Serial Device
+    COM_bytesize : int
+        The bytesize or number of bits sent per serial communication with the Serial Device
+    COM_stopbits : int
+        The stopbits or number of stop bits sent per serial communication with the Serial Device
+    COM_timeout : int | float
+        The amount of time to wait before timing out the Serial Device, when not recieving a response
+    limits : LimitDataDict | None
+        The Limits in the form of a LimitDataDict that apply to the readouts for this class
+    default_plot_len : int
+        The default number of samples that are stored in the plot
+    test : bool
+        The boolean that specifies if this class is in test mode or not. This disables the Pipe communication with the IO Process and random values are returned instead for this classes readouts.
+    bypass : bool
+        The boolean that specifies if to bypass the IO process, but instead read from the Serial Device directly.
+    pos : tuple[int, int]
+        The position on the GUI in pixels to render this classes GUI elements, like readouts and plots
+
+    Write Format:
+                    Address,  Function Code, Starting Address (2 byte), Number of Words to Read (2 bytes), CRC16 (2 Bytes)
+    wrt = s.write([0x01,        0x03,         0x00, 0x16,                 0x00, 0x02,                     0x25, 0xCF])
+
+    Response Format
+                 Address,  Function Code, Data Length,          Data,      CRC16 (2 Bytes)
+    wrt = s.write([0x01,        0x03,         0x02,          0x00, 0x02,     0x25, 0xCF])
+
+    Current Device settings:
+        Pairity = None
+        Baud = 9600
+        Slave Address = 1
+
+    """
+
+    def _define_settings(self):
+        """
+        This is where the settings for the GUI Element is defined so it can be modified without
+        changing the init when making child classes of GUI Element
+        """
+        self.settings = constants.Settings.IO.Serial
+
+        self._calibration = 0
+
+        self.setting_readouts : ReadoutsDict = {
+            'COM_port' : ('COM Port', 'Changes the COM port the device is connected to. Format must include COM. EX: "COM4"', 'Port', '[COM Port]', 'Input Text', ("COMX", )),
+            'COM_baudrate' : ('COM Baudrate', 'Changes the baudrate of the serial connection', 'Baudrate', '[Baudrate]', 'Input Int', ()),
+            'COM_parity' : ('COM Parity', 'Changes the parity of the serial connection. Options are: None : "N", Even : "E", Odd : "O", Mark : "M", Space : "S", ', 'Pairity', '[Parity]', 'Input Text', ("Parity", )),
+            'COM_bytesize' : ('COM Bytesize', 'Changes the bytesize of the serial connection. Options range from 5 bits to eight bits (5-8), ', 'Bytesize', '[Bytesize]', 'Input Int', ()),
+            'COM_stopbits' : ('COM Stopbits', 'Changes the stopbits of the serial connection. Options are 1, 1.5, 2, ', 'Stopbits', '[Stopbits]', 'Input Float', ('%.1f',)),
+            'calibration' : ('Calibration', 'Calibrates the pressure sensor readout such that the current reading is treated as the value specified', 'Pressure', '[kPa]', 'Input Float', ('%.3f',)),
+
+        }
+
+    def _define_readouts(self):
+        """
+        This is where the readouts for the GUI Element is defined so it can be modified without
+        changing the init when making child classes of GUI Element
+        """
+
+        self.pressure = 0
+
+        self.crc16_func = crcmod.Crc(0x18005, rev=True, initCrc=0xFFFF, xorOut=0x0000) #0x18005 rev = 0x1A001
+
+        self.readouts : ReadoutsDict = {
+            'pressure' : ('Pressure', 'The Pressure read by the pressure sensor', 'Pressure', '[kPa]', 'Analog', ('%.2f',))
+        }
+
+    def _define_plot_data(self):
+        """
+        This is where the plot data for the GUI Element is defined so it can be modified without
+        changing the init when making child classes of GUI Element
+        """
+
+        self.plot_data : PlotDataDict = {
+            'Main Readouts' : {'Pressure' :  ('pressure', 'Pressure', '[kPa]', deque([], maxlen=self.default_plot_len), deque([], maxlen=self.default_plot_len))}
+        }  
+
+    def _define_serial_command_lookup(self):
+        """
+        This is where the serial lookup is defined so it can be modified without changing the init when
+        making child classes of SerialDevice
+        """
+        if not isinstance(self.device_number, int):
+            self.printer('The ', self.name, 'Pressure sensor was initialized without a valid device_number')
+            self.logger.log(self.logger.CRITICAL, 'The ', self.name, 'Pressure sensor was initialized without a valid device_number')
+            raise Exception
+        else:
+            self.serial_command_lookup : SerialCommandDict = {
+                    (self.device_number, 0x03, 0x00, 0x16, 0x00, 0x02) : (self.device_number, 0x03, 0x04, 'Data 1', 'Data 2', 'Data 3', 'Data 4', 'CRC_low', 'CRC_high'), 
+                    (self.device_number, 0x06, 0x00, 0x18, 'float 1', 'float 2') : (self.device_number, 0x06, 0x00, 0x18, 'float 1', 'float 2', 'CRC_low', 'CRC_high'), # Calibration write 1
+                    (self.device_number, 0X06, 0x00, 0x00, 0x00, 'new device number') : (self.device_number, 0X06, 0x00, 0x00, 0x00, 'new device number', 'CRC_low', 'CRC_high'), # New Device number
+                    # Read pressure (0x2002, 2 registers) -> 9-byte reply
+                    #(self.device_number, 0x03, 0x20, 0x02, 0x00, 0x02) : (self.device_number, 0x03, 0x04, 'Data 1', 'Data 2', 'Data 3', 'Data 4', 'CRC_low', 'CRC_high'), # Read Pressure
+                    # Zero calibration step 1: start (0x3001 = 1) -> echo
+                    #(self.device_number, 0x06, 0x30, 0x01, 0x00, 0x01) : (self.device_number, 0x06, 0x30, 0x01, 0x00, 0x01, 'CRC_low', 'CRC_high'), # Calibration write 1
+                    # Zero calibration step 2: read status (0x3003, 1 register) -> 7-byte reply
+                    #(self.device_number, 0x03, 0x30, 0x03, 0x00, 0x01) : (self.device_number, 0x03, 0x02, 'Status high', 'Status low', 'CRC_low', 'CRC_high'),
+                    # Zero calibration step 3: exit and save (0x3004 = 1) -> echo
+                    #(self.device_number, 0x06, 0x30, 0x04, 0x00, 0x01) : (self.device_number, 0x06, 0x30, 0x04, 0x00, 0x01, 'CRC_low', 'CRC_high'),
+                    # Change device address (0x1100)
+                    #(self.device_number, 0x06, 0x11, 0x00, 0x00, 'new device number') : (self.device_number, 0x06, 0x11, 0x00, 0x00, 'new device number', 'CRC_low', 'CRC_high'),
+                    # Set unit (0x2600), 1 = kPa
+                    #(self.device_number, 0x06, 0x26, 0x00, 0x00, 'unit') : (self.device_number, 0x06, 0x26, 0x00, 0x00, 'unit', 'CRC_low', 'CRC_high'),
+                } 
+    
+    def _define_default_read(self):
+        """
+        This is where the serial default read is defined, so read() can be called without a command argument if desired
+        """
+
+        if not isinstance(self.device_number, int):
+            self.printer('The ', self.name, 'Pressure sensor was initialized without a valid device_number')
+            self.logger.log(self.logger.CRITICAL, 'The ', self.name, 'Pressure sensor was initialized without a valid device_number')
+            raise Exception
+        else:
+            self.default_read : list[int] = [self.device_number, 0x03, 0x00, 0x16, 0x00, 0x02]
+            #self.default_read : list[int] = [self.device_number, 0x03, 0x20, 0x02, 0x00, 0x02]
+    #-------------------------------------------------------------------------------------------------------
+    # Calibration Property
+    @property
+    def calibration(self):
+        return self._calibration
+    
+    @calibration.setter
+    def calibration(self, value : int):
+        self._calibration = value
+        self.calibrate(value)
+
+    @calibration.getter
+    def calibration(self):
+        return self._calibration
+
+
+    def CS_calculation (self, command : list[int]) -> list[int]:
+        """
+        Checksum calculation formula to verify if the data was recieved correctly
+
+        Checksum calculation: CRC 16
+        """
+        # Reset it to default CRC, since CRC on send side does not ever update
+        # This is because the add_read() function sends the current CRC to the IO process, but then it never updates
+        # So in the CS_Calculation we also cannot update the CRC value, so we keep copying the original that matches the state of the IO CRC
+        self.crc16_recieve_func = self.crc16_func.copy()
+
+        # Find the CRC of the command using the reset CRC
+        self.crc16_recieve_func.update(bytearray((command))) 
+
+        res = self.crc16_recieve_func.crcValue
+
+        byte1, byte2 = res.to_bytes(2, 'little') # Unpack the CRC into bytes
+
+        #print(hex(byte1), hex(byte2)) #0x25CF
+
+        return [byte1, byte2]
+    
+    def set(self, updated_value : bytes) -> None:
+        """
+        Sets the new values for the element from the IO process
+
+        Unpacks the result from a read() to get the pressure on the specified Sensor
+        
+        Sets device status to True as data is being recieved and set
+        """
+        if not self._status:
+            self.status = True
+        self.frames_data_not_set = 0
+        # -Calibration write replies (function 0x10) also arrive here, only unpack the read reply (function 0x03)
+        # +Write echoes (0x06) need no unpacking
+        
+        if updated_value[1] != 0x03:
+          return
+
+        self.pressure = struct.unpack('>f', updated_value[3:-2])[0]
+        #if updated_value[2] == 0x04:
+            # Pressure float: device sends the low word first (1-0-3-2), so swap the words back
+            #data = updated_value[3:7]
+            #self.pressure = struct.unpack('>f', data[2:4] + data[0:2])[0]
+
+        #elif updated_value[2] == 0x02:
+            #Calibration status reply from 0x3003
+            #cal_status = struct.unpack('>H', updated_value[3:5])[0]
+            #self._handle_calibration_status(cal_status)
+
+    '''
+    def calibrate(self, calibration_value : int):
+        """ Calibrates the Pressure Serial Device to the set value
+        """
+
+        if (calibration_value < -19999) or (calibration_value > 99999):
+            self.GUI_Framework.popup_message("The Valid Range of Pressure Calibration is from -19999-99999 only", "Pressure Calibration Error:")
+            self.printer('The ', self.name, "Valid Range of calibration is from -19999-99999 only")
+            self.logger.log(self.logger.ERROR, 'The ', self.name, "Valid Range of calibration is from -19999-99999 only")
+        
+        else:
+            #bytelist = list(int(calibration_value).to_bytes(length=2, byteorder="big")) #, Byte_3, Byte_4
+
+            bytelist = list(struct.pack('>f', calibration_value))
+
+            command = [self.device_number, 0x06, 0x00, 0x18] + bytelist #[self.device_number, 0x06, 0x00, 0x18, 0x00, 0x04] + bytelist
+            if self.bypass:
+                updated_value = self.serial_write_read(command) # No result unless bypass
+            else:
+                self.write(command)
+     '''  
+    CAL_STATUS_MESSAGES = {
+        0x0002 : "Reference information not received / unavailable",
+        0x0003 : "Signal unstable or out of range",
+        0x0004 : "Slope or offset out of allowable range",
+        }
+
+    def calibrate(self, calibration_value : float):
+        """ Zero-calibrates the sensor: the current pressure becomes the sensor's lower range limit.
+            The P400 does not support calibrating to an arbitrary value.
+        """
+        if calibration_value != 0:
+            self.GUI_Framework.popup_message("This sensor only supports zero calibration. Enter 0 with the sensor vented to atmosphere.", "Pressure Calibration Error:")
+            return
+
+        self._cal_poll_count = 0
+        self.write([self.device_number, 0x06, 0x30, 0x01, 0x00, 0x01])   # Step 1: start
+        self.read([self.device_number, 0x03, 0x30, 0x03, 0x00, 0x01])    # Step 2: ask for status
+
+    def _handle_calibration_status(self, cal_status : int):
+        if cal_status == 0x0001 and self._cal_poll_count < 10:           # Still in progress, ask again
+            self._cal_poll_count += 1
+            self.read([self.device_number, 0x03, 0x30, 0x03, 0x00, 0x01])
+            return
+
+        if cal_status != 0x0000:
+            msg = self.CAL_STATUS_MESSAGES.get(cal_status, f"Unknown status {cal_status:#06x}")
+            self.GUI_Framework.popup_message(msg, "Pressure Calibration Error:")
+            self.logger.log(self.logger.ERROR, 'The ', self.name, 'calibration failed: ', msg)
+
+        self.write([self.device_number, 0x06, 0x30, 0x04, 0x00, 0x01])   # Step 3: exit (and save if successful)
+     
+    def change_device_address(self, new_device_number : int):
+        """ Changes the Address the Command are sent to
+            In RS485, each device has its own slave address so the slave address in the message being sent has to match the slave address of the device
+        """
+        '''
+        if (new_device_number < 1) or (new_device_number > 255):
+            self.printer('The ', self.name, "Valid Range of device address is from 1-255 only")
+            self.logger.log(self.logger.ERROR, 'The ', self.name, "Valid Range of device address is from 1-255 only")
+        '''
+        if (new_device_number < 1) or (new_device_number > 247):
+            self.printer('The ', self.name, "Valid Range of device address is from 1-247 only")
+            self.logger.log(self.logger.ERROR, 'The ', self.name, "Valid Range of device address is from 1-247 only")
+        else:
+            change_device_command = [self.device_number, 0X06, 0x00, 0x00, 0x00, new_device_number] 
+            #change_device_command = [self.device_number, 0x06, 0x11, 0x00, 0x00, new_device_number]
+
+            self.write(change_device_command)
+
+            self.device_number = new_device_number
+
+    def set_unit(self, unit_code : int = 1):
+        """ Sets the unit the sensor reports in (register 0x2600). 1 = kPa, which the GUI expects """
+        self.write([self.device_number, 0x06, 0x26, 0x00, 0x00, unit_code])
+
+
+    def initialize_serial(self) -> None:
+        """
+        Starts a serial connection with the target COM Port for the pressure sensor
+
+        This needs to be overrriden from the serial class because the CRC calculation has to be reset when we re-initialize
+        """
+        self.crc16_func = crcmod.Crc(0x18005, rev=True, initCrc=0xFFFF, xorOut=0x0000) #0x18005 rev = 0x1A001
+
+        if self.test:
+            pass
+        elif self.bypass:
+            self.Serial = serial.Serial(self.COM_port, baudrate=self.COM_baudrate, bytesize=self.COM_bytesize, parity=self.COM_parity, stopbits=self.COM_stopbits, timeout=self.timeout)
+        else:
+            self.MultiprocessingPipe.setup_pipe_send(constants.Commands.IO.SERIAL_INIT, self.COM_port, self.COM_baudrate, self.COM_bytesize, self.COM_parity, self.COM_stopbits, self.timeout, bytes(self.prepare_write(self.default_read)), len(self.serial_command_lookup[self.find_serial_command(self.default_read)]))
+   
+    

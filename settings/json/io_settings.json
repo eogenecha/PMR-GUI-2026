@@ -1,0 +1,13 @@
+{
+    "Settings": {
+        "LJ Commander": {
+            "handle": 1,
+            "autoread": true,
+            "autoread_freq": 60
+        },
+        "Serial Commander": {
+            "autoread": 1,
+            "autoread_freq": 10
+        }
+    }
+}

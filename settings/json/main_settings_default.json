@@ -1,0 +1,35 @@
+{
+    "Settings": {
+        "Blower Relay": {
+            "DIO_value": 0.0
+        },
+        "Throttle": {
+            "frequency_PWM": 20000,
+            "kp": 100,
+            "ki": 0,
+            "kd": 20,
+            "frequency": 20,
+            "setpoint": 0,
+            "enabled": true
+        },
+        "PD Motor": {
+            "switch_state": "11001111",
+            "frequency_PWM": 3.3333333333333335,
+            "duty_cycle_PWM": 50,
+            "DIO_value_ENA": 1,
+            "DIO_value_DIR": 0,
+            "RPM": 1
+        },
+        "SerialCommander": {
+            "autoread": true,
+            "autoread_freq": 10
+        },
+        "LabJackCommander": {
+            "autoread": true,
+            "autoread_freq": 60
+        },
+        "Recorder": {
+            "recording_rate": 8.0
+        }
+    }
+}

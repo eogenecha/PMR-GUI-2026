@@ -1,0 +1,413 @@
+{
+    "Settings": {
+        "MAF": {
+            "handle": 1,
+            "AIN_number": 0,
+            "AIN_name": "AIN0",
+            "limits": {
+                "AIN_value": [
+                    false,
+                    null
+                ],
+                "AIN_converted": [
+                    false,
+                    null
+                ]
+            },
+            "AIN_register": 0,
+            "AIN_datatype": 3
+        },
+        "Gas Analyzer": {
+            "handle_O2": 1,
+            "handle_CO": 1,
+            "handle_NOX": 1,
+            "AIN_number_O2": 7,
+            "AIN_number_CO": 6,
+            "AIN_number_NOX": 5,
+            "limits": {
+                "AIN_value_O2": [
+                    false,
+                    null
+                ],
+                "AIN_converted_O2": [
+                    false,
+                    null
+                ],
+                "AIN_value_CO": [
+                    false,
+                    null
+                ],
+                "AIN_converted_CO": [
+                    false,
+                    null
+                ],
+                "AIN_value_NOX": [
+                    false,
+                    null
+                ],
+                "AIN_converted_NOX": [
+                    false,
+                    null
+                ]
+            }
+        },
+        "Blower Relay": {
+            "handle": 1,
+            "DIO_value": 0.0,
+            "DIO_number": 3,
+            "DIO_type": "FIO",
+            "DIO_name": "FIO3",
+            "DIO_register": 2003,
+            "DIO_datatype": 0,
+            "limits": {
+                "DIO_value": [
+                    false,
+                    null
+                ]
+            }
+        },
+        "Throttle": {
+            "handle_PWM": 1,
+            "DIO_number_PWM": 7,
+            "DIO_type_PWM": "FIO",
+            "CLOCK_SOURCE_PWM": 1,
+            "handle_TPS": 4,
+            "AIN_number_TPS": 1,
+            "limits": {
+                "AIN_value_TPS": [
+                    false,
+                    null
+                ],
+                "AIN_converted_TPS": [
+                    false,
+                    null
+                ],
+                "frequency_PWM": [
+                    false,
+                    null
+                ],
+                "duty_cycle_PWM": [
+                    false,
+                    null
+                ],
+                "DIO_value_PWM": [
+                    false,
+                    null
+                ],
+                "kp": [
+                    false,
+                    null
+                ],
+                "ki": [
+                    false,
+                    null
+                ],
+                "kd": [
+                    false,
+                    null
+                ],
+                "frequency": [
+                    false,
+                    null
+                ],
+                "setpoint": [
+                    false,
+                    null
+                ],
+                "output_control": [
+                    false,
+                    null
+                ],
+                "enabled": [
+                    false,
+                    null
+                ]
+            },
+            "frequency_PWM": 20000,
+            "kp": 2.0,
+            "ki": 0.0,
+            "kd": 1.0,
+            "frequency": 60.0,
+            "setpoint": 98.0,
+            "enabled": 1
+        },
+        "PD Motor": {
+            "handle_PWM": 1,
+            "handle_ENA": 1,
+            "handle_DIR": 1,
+            "DIO_number_PWM": 6,
+            "DIO_number_ENA": 5,
+            "DIO_number_DIR": 4,
+            "DIO_type_PWM": "FIO",
+            "DIO_type_ENA": "FIO",
+            "DIO_type_DIR": "FIO",
+            "CLOCK_SOURCE_PWM": 2,
+            "MAX_RPM": 1000,
+            "CURRENT_MAX": 4,
+            "PPR_LUT": {
+                "15": 200,
+                "7": 400,
+                "11": 800,
+                "3": 1600,
+                "13": 3200,
+                "5": 6400,
+                "9": 12800,
+                "1": 25600,
+                "14": 1000,
+                "6": 2000,
+                "10": 4000,
+                "2": 5000,
+                "12": 8000,
+                "4": 10000,
+                "8": 20000,
+                "0": 25000
+            },
+            "current_LUT": {
+                "7": [
+                    1,
+                    0.71
+                ],
+                "3": [
+                    1.46,
+                    1.04
+                ],
+                "5": [
+                    1.91,
+                    1.36
+                ],
+                "1": [
+                    2.37,
+                    1.69
+                ],
+                "6": [
+                    2.84,
+                    2.03
+                ],
+                "2": [
+                    3.31,
+                    2.36
+                ],
+                "4": [
+                    3.76,
+                    2.69
+                ],
+                "0": [
+                    4.5,
+                    3.2
+                ]
+            },
+            "switch_state": "11001111",
+            "frequency_PWM": 3.3333333333333335,
+            "duty_cycle_PWM": 50,
+            "DIO_value_ENA": 1,
+            "DIO_value_DIR": 0,
+            "RPM": 1,
+            "limits": {
+                "powder_flow": [
+                    false,
+                    null
+                ],
+                "RPM": [
+                    false,
+                    null
+                ],
+                "switch_state": [
+                    false,
+                    null
+                ],
+                "frequency_PWM": [
+                    false,
+                    null
+                ],
+                "duty_cycle_PWM": [
+                    false,
+                    null
+                ],
+                "DIO_value_PWM": [
+                    false,
+                    null
+                ],
+                "DIO_value_ENA": [
+                    false,
+                    null
+                ],
+                "DIO_value_DIR": [
+                    false,
+                    null
+                ]
+            }
+        },
+        "Pre-HX TC": {
+            "handle": 1,
+            "AIN_number": 4,
+            "AIN_name": "AIN4",
+            "limits": {
+                "AIN_value": [
+                    false,
+                    null
+                ],
+                "AIN_converted": [
+                    false,
+                    null
+                ]
+            },
+            "AIN_register": 8,
+            "AIN_datatype": 3
+        },
+        "Post-HX TC": {
+            "handle": 1,
+            "AIN_number": 3,
+            "AIN_name": "AIN3",
+            "AIN_register": 6,
+            "AIN_datatype": 3,
+            "range": 0.075,
+            "ef_index": 22,
+            "ef_config_a": 1,
+            "ef_config_b": 60052,
+            "ef_config_d": 1.0,
+            "ef_config_e": 0.0,
+            "limits": {
+                "AIN_value": [
+                    false,
+                    null
+                ],
+                "AIN_converted": [
+                    false,
+                    null
+                ]
+            }
+        },
+        "Reactor TC": {
+            "handle": 1,
+            "AIN_number": 2,
+            "AIN_name": "AIN2",
+            "AIN_register": 4,
+            "AIN_datatype": 3,
+            "range": 0.075,
+            "ef_index": 22,
+            "ef_config_a": 1,
+            "ef_config_b": 60052,
+            "ef_config_d": 1.0,
+            "ef_config_e": 0.0,
+            "limits": {
+                "AIN_value": [
+                    false,
+                    null
+                ],
+                "AIN_converted": [
+                    false,
+                    null
+                ]
+            }
+        },
+        "Atm CO2": {
+            "COM_port": "COM7",
+            "device_number": null,
+            "num_CS": 1,
+            "COM_baudrate": 9600,
+            "COM_parity": "N",
+            "COM_bytesize": 8,
+            "COM_stopbits": 1,
+            "timeout": 1,
+            "limits": {
+                "CO2": [
+                    false,
+                    null
+                ],
+                "VOC": [
+                    false,
+                    null
+                ],
+                "RH": [
+                    false,
+                    null
+                ],
+                "temperature": [
+                    false,
+                    null
+                ],
+                "PM_2_5": [
+                    false,
+                    null
+                ]
+            }
+        },
+        "Reactor CO2": {
+            "COM_port": "COM8",
+            "device_number": null,
+            "num_CS": 1,
+            "COM_baudrate": 9600,
+            "COM_parity": "N",
+            "COM_bytesize": 8,
+            "COM_stopbits": 1,
+            "timeout": 1,
+            "limits": {
+                "CO2": [
+                    false,
+                    null
+                ],
+                "VOC": [
+                    false,
+                    null
+                ],
+                "RH": [
+                    false,
+                    null
+                ],
+                "temperature": [
+                    false,
+                    null
+                ],
+                "PM_2_5": [
+                    false,
+                    null
+                ]
+            }
+        },
+        "Pre-F Pres": {
+            "COM_port": "COM6",
+            "device_number": 1,
+            "num_CS": 2,
+            "COM_baudrate": 9600,
+            "COM_parity": "N",
+            "COM_bytesize": 8,
+            "COM_stopbits": 1,
+            "timeout": 1,
+            "limits": {
+                "pressure": [
+                    false,
+                    null
+                ]
+            }
+        },
+        "Post-F Pres": {
+            "COM_port": "COM5",
+            "device_number": 2,
+            "num_CS": 2,
+            "COM_baudrate": 9600,
+            "COM_parity": "N",
+            "COM_bytesize": 8,
+            "COM_stopbits": 1,
+            "timeout": 1,
+            "limits": {
+                "pressure": [
+                    false,
+                    null
+                ]
+            }
+        },
+        "SerialCommander": {
+            "autoread": 1,
+            "autoread_freq": 10
+        },
+        "LabJackCommander": {
+            "handle": 1,
+            "autoread": true,
+            "autoread_freq": 60
+        },
+        "Recorder": {
+            "recording_rate": 8.0
+        },
+        "GUIBase": {}
+    }
+}

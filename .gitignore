@@ -179,3 +179,10 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+logs/
+*.prof
+Profile_copied.txt
+profile_no_filtering_copied.txt
+tempCodeRunnerFile.py
+Thumbs.db
