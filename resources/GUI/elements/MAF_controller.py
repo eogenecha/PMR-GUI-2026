@@ -155,6 +155,8 @@ class MAFController(SerialDevice):
         """
         This is where the serial lookup is defined so it can be modified without changing the init when
         making child classes of SerialDevice
+
+        Register addresses are the PDU addresses from the Modbus manual 9.17.035 section 4.2.6
         """
         if not isinstance(self.device_number, int):
             self.printer('The ', self.name, 'MAF Controller was initialized without a valid device_number')
@@ -162,22 +164,26 @@ class MAFController(SerialDevice):
             raise Exception
         else:
             self.serial_command_lookup : SerialCommandDict = {
-                    (self.device_number, 0x03, 0x00, 0x16, 0x00, 0x02) : (self.device_number, 0x03, 0x04, 'Data 1', 'Data 2', 'Data 3', 'Data 4', 'CRC_low', 'CRC_high'), 
-                    (self.device_number, 0x06, 0x00, 0x18, 'float 1', 'float 2') : (self.device_number, 0x06, 0x00, 0x18, 'float 1', 'float 2', 'CRC_low', 'CRC_high'), # Calibration write 1
-                    (self.device_number, 0X06, 0x00, 0x00, 0x00, 'new device number') : (self.device_number, 0X06, 0x00, 0x00, 0x00, 'new device number', 'CRC_low', 'CRC_high'), # New Device number
-                    # Read pressure (0x2002, 2 registers) -> 9-byte reply
-                    #(self.device_number, 0x03, 0x20, 0x02, 0x00, 0x02) : (self.device_number, 0x03, 0x04, 'Data 1', 'Data 2', 'Data 3', 'Data 4', 'CRC_low', 'CRC_high'), # Read Pressure
-                    # Zero calibration step 1: start (0x3001 = 1) -> echo
-                    #(self.device_number, 0x06, 0x30, 0x01, 0x00, 0x01) : (self.device_number, 0x06, 0x30, 0x01, 0x00, 0x01, 'CRC_low', 'CRC_high'), # Calibration write 1
-                    # Zero calibration step 2: read status (0x3003, 1 register) -> 7-byte reply
-                    #(self.device_number, 0x03, 0x30, 0x03, 0x00, 0x01) : (self.device_number, 0x03, 0x02, 'Status high', 'Status low', 'CRC_low', 'CRC_high'),
-                    # Zero calibration step 3: exit and save (0x3004 = 1) -> echo
-                    #(self.device_number, 0x06, 0x30, 0x04, 0x00, 0x01) : (self.device_number, 0x06, 0x30, 0x04, 0x00, 0x01, 'CRC_low', 'CRC_high'),
-                    # Change device address (0x1100)
-                    #(self.device_number, 0x06, 0x11, 0x00, 0x00, 'new device number') : (self.device_number, 0x06, 0x11, 0x00, 0x00, 'new device number', 'CRC_low', 'CRC_high'),
-                    # Set unit (0x2600), 1 = kPa
-                    #(self.device_number, 0x06, 0x26, 0x00, 0x00, 'unit') : (self.device_number, 0x06, 0x26, 0x00, 0x00, 'unit', 'CRC_low', 'CRC_high'),
-                } 
+                    # Read Fmeasure (0xA100, 2 registers, float) 
+                    (self.device_number, 0x03, 0xA1, 0x00, 0x00, 0x02) : (self.device_number, 0x03, 0x04, 'Data 1', 'Data 2', 'Data 3', 'Data 4', 'CRC_low', 'CRC_high'),
+                    # Write Setpoint (0x0021, integer 0-32000)
+                    #(self.device_number, 0x06, 0x00, 0x21, 'value high', 'value low') : (self.device_number, 0x06, 0x00, 0x21, 'value high', 'value low', 'CRC_low', 'CRC_high'),
+                    # Write Control Mode (0x0024)
+                    (self.device_number, 0x06, 0x00, 0x24, 0x00, 'control mode') : (self.device_number, 0x06, 0x00, 0x24, 0x00, 'control mode', 'CRC_low', 'CRC_high'),
+                    # Write Init Reset (0x000A), 64 = unlock, 82 = lock 
+                    (self.device_number, 0x06, 0x00, 0x0A, 0x00, 'init reset') : (self.device_number, 0x06, 0x00, 0x0A, 0x00, 'init reset', 'CRC_low', 'CRC_high'),
+                    # Write Calibration Mode (0x0E61), 0 = idle, 9 = start zeroing 
+                    (self.device_number, 0x06, 0x0E, 0x61, 0x00, 'calibration mode') : (self.device_number, 0x06, 0x0E, 0x61, 0x00, 'calibration mode', 'CRC_low', 'CRC_high'),
+                    # Read Calibration Mode (0x0E61, 1 register)
+                    (self.device_number, 0x03, 0x0E, 0x61, 0x00, 0x01) : (self.device_number, 0x03, 0x02, 'Status high', 'Status low', 'CRC_low', 'CRC_high'),
+                    # Write Wink (0x0000), 0x3900 = blink the LEDs for 9 seconds
+                    #(self.device_number, 0x06, 0x00, 0x00, 0x39, 0x00) : (self.device_number, 0x06, 0x00, 0x00, 0x39, 0x00, 'CRC_low', 'CRC_high'),
+                    # Write Modbus slave address (0x0FAA) 
+                    #(self.device_number, 0x06, 0x0F, 0xAA, 0x00, 'new device number') : (self.device_number, 0x06, 0x0F, 0xAA, 0x00, 'new device number', 'CRC_low', 'CRC_high'),
+                    # Write Fsetpoint (0xA118, 2 registers, float) with function 0x10 
+                    # Keep this one LAST: it is 11 bytes long, and find_serial_command() would index past the end of a 6-byte command if it got to this key first
+                    (self.device_number, 0x10, 0xA1, 0x18, 0x00, 0x02, 0x04, 'float 1', 'float 2', 'float 3', 'float 4') : (self.device_number, 0x10, 0xA1, 0x18, 0x00, 0x02, 'CRC_low', 'CRC_high'),
+            }
     
     def _define_default_read(self):
         """

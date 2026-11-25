@@ -104,6 +104,7 @@ if __name__ == '__main__':
     from resources.GUI.elements.serial import SerialDevice
     from resources.GUI.elements.CO2_meter import CO2Meter
     from resources.GUI.elements.pressure_sensor import PressureSensor
+    from resources.GUI.elements.MAF_controller import MAFController 
 
     from resources.GUI.elements.serial_com_w_GUI import SerialCommandGUI
     from resources.GUI.elements.labjack_com_w_GUI import LJCommandGUI
@@ -410,6 +411,7 @@ if __name__ == '__main__':
     Post_Filter_Pressure = PressureSensor('Pre-F Pres', 'COM5', t_start, MainToIOMultiprocessPipe, MainLog, main_print, device_number=1, num_CS=2, test=test_Main, pos=(90, 450))
     Pre_Filter_Pressure = PressureSensor('Post-F Pres', 'COM6', t_start, MainToIOMultiprocessPipe, MainLog, main_print, device_number=2, num_CS=2, test=test_Main, pos=(245, 450)) #change device number back to 2 if its wrong
 
+    #MAF_Controller = MAFController('MAF Ctrl', 'COM', t_start, MainToIOMultiprocessPipe, MainLog, main_print, device_number=1, num_CS=2, COM_baudrate=19200, COM_parity=serial.PARITY_EVEN, test=test_Main, pos=(400, 450))
     Serial_Commander = SerialCommandGUI(t_start, MainToIOMultiprocessPipe, MainLog, main_print)
 
     GUI_Elements : list[GUIElement] = [MAF_Sensor,
@@ -424,6 +426,7 @@ if __name__ == '__main__':
                                         Reactor_CO2,
                                         Post_Filter_Pressure,
                                         Pre_Filter_Pressure,
+                                        #MAF_Controller,
                                         Serial_Commander]
 
     # This includes the GUI Elements which are part of other GUI Elements!
