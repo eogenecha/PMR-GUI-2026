@@ -255,7 +255,10 @@ if __name__ == '__main__':
         :param title: The title of the message popup
         :type title: str
         """
-
+        #Agri Code 
+        level = "error" if "error" in title.lower() else "info"
+        GUI.notify_user(f"{title} {message}", level, show_popup=False)
+        #-------------
         GUI.GUI_Framework.popup_message(message, title)
 
     def filter_first_pipe_send():
