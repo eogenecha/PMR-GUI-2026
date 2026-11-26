@@ -314,6 +314,8 @@ if __name__ == '__main__':
             constants.Commands.IO.SERIAL_LOOKUP : (serial_lookup_dict, ()),
             constants.Commands.Calculation.HANDLER_LOOKUP : (handler_lookup_dict, ()),
             constants.Commands.Main.POPUP_MESSAGE : (popup_message, ()),
+            #Agri Code
+            constants.Commands.Main.SETTINGS_LOAD_WARNING : (lambda message: GUI.notify_user(message, "warning"), ()),
         })
 
         return main_lookup, LJ_lookup, serial_lookup, handler_lookup
@@ -496,9 +498,11 @@ if __name__ == '__main__':
     # Must be the first command to be sent to IO, otherwise things may try write to a LJ that is not open yet
     LJ_Commander.LJ_open()
 
+    #Agri code change
     # Load the last run settigs
-    MainSettings.load_settings()
-
+    #MainSettings.load_settings()
+    # Load the last run settigs
+    startup_settings_warning = MainSettings.load_settings()
     #---------------------------------------------------------------------------------------------------
     #   Sensors Initial Add Reads for Autoread and Other things that Run Once for Intialization
     #---------------------------------------------------------------------------------------------------
@@ -524,6 +528,10 @@ if __name__ == '__main__':
     dpg.set_exit_callback(on_close)
 
     dpg.render_dearpygui_frame()
+    #agri code
+    if startup_settings_warning:
+        GUI.notify_user(startup_settings_warning, "warning")
+
     while dpg.is_dearpygui_running():
         
         # Get the data from the pipes to see what the IO and Cal processes want the main program to do and execute those functions

@@ -10,6 +10,7 @@
 
 from __future__ import annotations
 
+from logging import warning
 from typing import Any, Callable, TYPE_CHECKING
 
 if TYPE_CHECKING:
@@ -138,6 +139,13 @@ class GUIBase(GUIElement):
         self.border_size =  8 # dpg.mvStyleVar_WindowPadding
         self.menu_bar_size = 26
         self.tab_size = 28
+        #--------------------------Agri code
+        self.log_events = [] #we need this list to be accessible after init executes for different methods of the GUIbase
+
+        #Track critical alerts that are not resolved
+        # Each alert will have a unique id so it doesn't keep spamming the same error
+        self.active_alerts = {}
+        #--------------------------
 
         #self.width_small_character = 6.5
         #self.width_med_character = 9.5
@@ -398,13 +406,17 @@ class GUIBase(GUIElement):
         self.logger.log(self.logger.INFO, "Settings Saved")
         self.printer("Settings Saved")
         self.GUI_Framework.popup_message("Settings Saved to path: " + os.path.join(os.path.abspath(os.getcwd()), constants.Settings.Main.JSON_LOC.split("main_settings")[0]), "Save Information:")
-
+        #Agri code 
+        #Record the event in our GUI logs tab
+        self.notify_user("Settings saved successfully", "success")
 
     def _load_settings_callback(self, sender : int | str, app_data : None, user_data : None) -> None:
         """
         Wrapper for self.Main_Settings.load_settings(), to account for callback variables
         """
-
+        #-Agri code
+        warning = self.Main_Settings.load_settings()
+        
         self.Main_Settings.load_settings()
 
         self.Main_to_IO_Pipe.setup_pipe_send(constants.Commands.Settings.SETTINGS_LOAD)
@@ -413,12 +425,15 @@ class GUIBase(GUIElement):
         self.logger.log(self.logger.INFO, "Settings Loaded")
         self.printer("Settings Loaded")
         self.GUI_Framework.popup_message("Settings Loaded from path: " + os.path.join(os.path.abspath(os.getcwd()), constants.Settings.Main.JSON_LOC.split("main_settings")[0]), "Load Information:")
-
+         # Record the loading operation in the GUI Logs tab. Agri code
+        self.notify_user(warning or "GUI settings loaded successfully", "warning" if warning else "success")
 
     def _default_load_settings_callback(self, sender : int | str, app_data : None, user_data : None) -> None:
         """
         Wrapper for self.Main_Settings.load_settings(), to account for callback variables
         """
+         #-Agri code
+        warning = self.Main_Settings.load_settings(default=True)
 
         self.Main_Settings.load_settings(default=True)
 
@@ -427,11 +442,14 @@ class GUIBase(GUIElement):
 
         self.logger.log(self.logger.INFO, "Default Settings Loaded")
         self.printer("Default Settings Loaded")
+        self.notify_user(warning or "Default GUI settings loaded", "warning" if warning else "success",
+                                 show_popup=bool(warning) or not self._e_stop)
 
     def _change_recording_callback(self, sender : int | str, app_data : None, user_data : None) -> None:
         """
         Wrapper for self.Recording.enable, to account for callback variables
         """
+       
 
         self.Recording.enabled = not self.Recording._enabled
 
@@ -440,6 +458,8 @@ class GUIBase(GUIElement):
         
         self.logger.log(self.logger.INFO, "Recording : ", self.bool_text_conversion(self.Recording._enabled, 'Enabled/Disabled'))
         self.printer("Recording : ", self.bool_text_conversion(self.Recording._enabled, 'Enabled/Disabled'))
+        #-Agri code
+        self.notify_user("Recording " + self.bool_text_conversion(self.Recording._enabled, 'enabled/disabled'))
 
     def _change_logging_callback(self, sender : int | str, app_data : None, user_data : None) -> None:
         """
@@ -460,7 +480,8 @@ class GUIBase(GUIElement):
 
         dpg.configure_item("System_Settings_Logging_Button", label=self.bool_text_conversion(self.Logging.logging_enabled, 'Enabled/Disabled'))
         dpg.configure_item("Menu_Logging_Item", label=self.bool_text_conversion(self.Logging.logging_enabled, 'Enabled/Disabled'))
-
+        #-Agri code
+        self.notify_user("Logging " + self.bool_text_conversion(self.Logging.logging_enabled, 'enabled/disabled'))
 
     def _load_custom_settings_callback(self, sender : int | str, app_data : dict[str, Any], user_data : None):
         """
@@ -468,6 +489,9 @@ class GUIBase(GUIElement):
         """
         
         file_path : str = app_data['file_path_name']
+
+        #Agri code
+        warning = self.Main_Settings.load_settings(os.path.join(file_path, constants.Settings.Main.JSON_LOC.split('\\')[-1]))
         
         self.Main_Settings.load_settings(os.path.join(file_path, constants.Settings.Main.JSON_LOC.split('\\')[-1]))
 
@@ -477,6 +501,7 @@ class GUIBase(GUIElement):
         self.logger.log(self.logger.INFO, "Custom Settings Loaded From: ", file_path)
         self.printer("Custom Settings Loaded From: ", file_path)
         self.GUI_Framework.popup_message("Custom Settings Loaded From: " + file_path, "Load Information:")
+        self.notify_user(warning or "Custom GUI settings loaded from " + file_path, "warning" if warning else "success")
 
     def _save_custom_settings_callback(self, sender : int | str, app_data : dict[str, Any], user_data : None):
         """
@@ -493,7 +518,8 @@ class GUIBase(GUIElement):
         self.logger.log(self.logger.INFO, "Custom Settings Saved to: ", file_path)
         self.printer("Custom Settings Saved to: ", file_path)
         self.GUI_Framework.popup_message("Custom Settings Saved to: " + file_path, "Save Information:")
-
+        #-Agri code
+        self.notify_user("Custom settings saved to " + file_path, "success")
 
     def _settings_file_dialog(self):
         """
@@ -544,10 +570,13 @@ class GUIBase(GUIElement):
             self._default_load_settings_callback('', None, None)
             dpg.bind_item_theme(self.tag_e_stop, GUI_constants.THEME_BTN_ENABLED_RED)
             dpg.configure_item(self.tag_e_stop, label='Reset E-Stop')
+            #agri code
+            self.notify_user("E-stop activated", "warning")
 
         else: # Reset the button to the default look
             dpg.bind_item_theme(self.tag_e_stop, GUI_constants.THEME_BTN_ENABLED)
             dpg.configure_item(self.tag_e_stop, label='E-Stop')
+            self.notify_user("E-stop reset", "info")
 
     def check_status(self):
         """
@@ -565,6 +594,9 @@ class GUIBase(GUIElement):
         """
         update_GUI_readouts updates the settings and readouts for this GUI Element
         """
+         #New code Agri
+        self.GUI_Framework.update_notification()
+        self.update_logs()
 
         self.update_connections_images_settings()
         # Reactivate these if you add readouts to GUIBase
@@ -892,6 +924,15 @@ class GUIBase(GUIElement):
         for element in self.GUI_elements.values():
             #print(element.name, ' alert readings: ', element.GUI_Framework.alert_readouts)
             for attribute, alert_bool in element.GUI_Framework.alert_readouts.items():
+                #Agri code - add the alert to the active alerts set if it is not already there, and remove it if it is no longer an alert
+                alert_key = (element.name, attribute)
+                if alert_bool and alert_key not in self.active_limit_alerts:
+                    self.active_limit_alerts.add(alert_key)
+                    self.notify_user(f"{element.name}: {element.readouts[attribute][0]} outside limits", "warning")
+                elif not alert_bool and alert_key in self.active_limit_alerts:
+                    self.active_limit_alerts.remove(alert_key)
+                    self.notify_user(f"{element.name}: {element.readouts[attribute][0]} alert cleared", "info")
+                    #---------------------
                 if alert_bool:
                     with dpg.group(horizontal=True, parent=self.tag_alert_child_window):
                         dpg.add_spacer(width=self.sw_text_x_pos - 2*self.border_size)
@@ -964,6 +1005,24 @@ class GUIBase(GUIElement):
                 dpg.add_input_int(label="Input Int")
                 dpg.add_combo(("Yes", "No", "Maybe"), label="Combo")
 
+                 #New code - Agri
+
+                dpg.add_menu_item(
+                    label= "Test Notification",
+                    callback=lambda: self.GUI_Framework.show_notification(
+                        "This is my first notificaiton!"
+                        ,"warning"
+                    )
+                )
+                #add_log_event is defined within GUIbase so we don't need to reference the parent file
+                dpg.add_menu_item(
+                    label="Test Log Event",
+                    callback=lambda: self.add_log_event( 
+                        "Test log successfully created",
+                        "info"
+                    )
+                )
+                #----------------------------------------------
             with dpg.menu(label="DPG Resources"):
                 dpg.add_menu_item(label="Show About", callback=lambda:dpg.show_tool(dpg.mvTool_About))
                 dpg.add_menu_item(label="Show Metrics", callback=lambda:dpg.show_tool(dpg.mvTool_Metrics))
@@ -1180,6 +1239,22 @@ class GUIBase(GUIElement):
 
         # Main Tab
         with dpg.child_window(pos=[self.sw_width + self.border_size - 1, self.menu_bar_size + 3], autosize_x=True, autosize_y=True, border=True, tag="Main_Tabs"):
+             #Agri code
+               # Persistent critical alert banner (hidden by default).
+            with dpg.child_window(
+                tag="Critical_Alert_Banner",
+                height=65,
+                autosize_x=True,
+                show=False, #hides the banner at first
+                border=True
+            ):
+                dpg.add_text(
+                    "Critical alert",
+                    tag="Critical_Alert_Text",
+                    color=(255, 80, 80),
+                    wrap=900
+                )
+                #----------------------------------------------
             with dpg.tab_bar(label="Main_Tabs", reorderable=True, tag='Main_Tabs_Bar'):
 
                 with dpg.tab(label=" Overview ", tag=self.tag_tab_overview):
@@ -1202,7 +1277,81 @@ class GUIBase(GUIElement):
 
                 with dpg.tab(label=" Settings ", tag="Tab_Settings"):
                     self.build_settings()
-                
+                  #Agri Code
+                with dpg.tab(label= " Logs", tag= "Tab_Logs"):
+
+                    with dpg.child_window(
+                        autosize_x= True, #fills the available space based on the parent window
+                        autosize_y= True,
+                        tag= "Logs_Window"
+                    ):
+                        dpg.add_text("No logs events to display",
+                                     tag = "Logs_Empty_Text"
+                                     )
+    #Agri code
+
+    def add_log_event(self, message: str, level: str ="info") -> None:
+        # creates dictionary containing information about the log event
+        event = {"time": time.strftime("%H:%M:%S"), #time display in the log window to user
+                 "timestamp": time.monotonic(), #Keeps track of time so that within the GUI the message eventually disappears
+                 "level": level, # severity (info, error, warning)
+                 "message": message # description of the event
+                 }
+
+        #Store new event in our list of log events
+        self.log_events.append(event)
+        self.refresh_logs_display() #updates the log window with new event
+
+    def refresh_logs_display(self) ->None:
+        #Checks whether the Log window exsits before trying to make a change 
+        if not dpg.does_item_exist("Logs_Window"):
+            return
+        #Delte the existing elements within Log_window (children_only)
+        #Does not delete the window (parent element)
+        dpg.delete_item("Logs_Window", children_only= True)
+
+        #if there are no log events dispaly generic message in Log_Window
+        if not self.log_events:
+            dpg.add_text("No log events to display",
+                         parent= "Logs_Window",
+                        tag= "Logs_Empty_Text)"
+                         )
+            return
+        #Loops through each stored event and makes it readable to user through string formatting 
+        for event in self.log_events:
+
+            display_event = (f"{event['time']} | "
+            f"{event['level'].upper()} | "
+            f"{event['message']}"
+
+            )
+        #adds the formatted events to Logs_Window (we dont want to display the dictionaries themselves)
+            dpg.add_text(display_event, parent= "Logs_Window")
+
+    def update_logs(self)-> None:
+        #Get the current time
+        current_time = time.monotonic()
+
+        #Cretes a new list which only contains event whose duration is less than 5 minutes
+        recent_events = []
+
+        for event in self.log_events:
+            if current_time - event["timestamp"] < 300:
+                recent_events.append(event)
+        #Checks whether an expired events were removed
+        if len(recent_events) != len(self.log_events):
+            #Replaced stored list with filtered list
+            self.log_events = recent_events
+            #Updates the GUI Log_Window to remove expired entries
+            self.refresh_logs_display()
+    def notify_user(self, message: str, level : str ="info", show_popup: bool = True)->None:
+
+        #Record events in the gui logs tab
+        self.add_log_event(message, level)
+
+        #Display a temporary notifcaitom when requested
+        if show_popup:
+            self.GUI_Framework.queue_notification(message, level)
 
     def build(self, window) -> None:
         """
@@ -1225,6 +1374,12 @@ class GUIBase(GUIElement):
         
         # Build the main tabs at the top of the program
         self.build_tabs()
+
+        #Agri code - set the notify_user function to be used by the GUI_Framework and all GUI elements
+        self.GUI_Framework.report_notification = self.notify_user
+        for element in self.GUI_elements_extended:
+            element.GUI_Framework.report_notification = self.notify_user
+    
     
 
 

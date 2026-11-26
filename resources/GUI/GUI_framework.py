@@ -70,6 +70,11 @@ class GUIFramework():
 
     def __init__(self, GUI_Element : GUIElement, time_start : float, default_plot_len : int = 6000):
         
+        #Agri new attribute
+        self.notification_expires_at = None
+        self.report_notification: Callable[[str, str, bool], None] | None = None
+        self.notification_queue = deque() #Store pending notifications in the first-in, first-out order
+
         self.GUI_Element = GUI_Element
 
         self.time_start = time_start
@@ -1158,6 +1163,82 @@ class GUIFramework():
         with dpg.tooltip(t):
             dpg.add_text(message)
 
+#--------------New code implemented by -Agri--------------------------------------
+
+    def show_notification(self, message: str, notification_type : str = "info") -> None:
+        
+        tag = f"{self.name}_Notification"
+
+        if dpg.does_item_exist(tag):
+            dpg.delete_item(tag)
+        # Notification dimensions and positioning 
+        width = 350
+        height = 100
+        margin = 20
+
+        viewport_width = dpg.get_viewport_client_width() #Exclude Ops decorations only drawing area
+        viewport_height = dpg.get_viewport_client_height()
+
+        x = viewport_width - width - margin
+        y = viewport_height - height - margin
+
+        #Defines colours for different notificaiton types (RGB colour)
+
+        notification_colours = {
+            "info": (100,150,255),
+            "success": (80,180,100),
+            "warning": (255,180,50),
+            "error": (220, 70, 70)
+        }
+        #Uses info if unknown notification type is supplied
+        color = notification_colours.get(
+            notification_type, 
+            notification_colours ["info"]
+        )
+        
+        with dpg.window(
+            tag=tag,
+            label= "Notification",
+            pos= (x,y),
+            width=width,
+            height=height,
+            modal= False,
+            no_resize= True 
+        ):
+            dpg.add_text(message, wrap= width -20, color= color)
+
+        self.notification_expires_at = time.monotonic()  + 4.0
+
+    def update_notification(self) -> None:
+
+        #Does nothing since no notification is being displayed
+        if self.notification_expires_at is None:
+            return
+
+        #Check whether the current notification has expired
+        if time.monotonic() >= self.notification_expires_at:
+            
+            tag = f"{self.name}_Notification"
+            #Removes the old expired notification window
+            if dpg.does_item_exist(tag):
+                dpg.delete_item(tag)
+            #Resets notifcation timer
+            self.notification_expires_at = None
+
+            #Display the next waiting notification, if one exists.
+            if self.notification_queue:
+                next_message, next_type = self.notification_queue.popleft()
+                self.show_notification(next_message,next_type)
+    def queue_notification(self, message:str, notification_type : str = "info") ->None:
+
+        #Add notification to the waiting queue
+        self.notification_queue.append((message, notification_type))
+
+        #If no notification is currently displayed, show the first one
+        if self.notification_expires_at is None:
+            next_message, next_type = self.notification_queue.popleft()
+            self.show_notification(next_message, next_type)
+#-----------------------------------------------------------------------------------------
     def popup_message(self, message : str, title : str = "Error:"):
         """
         Popup so the User knows what went wrong if an error or, can be used as an information tool as well to notify user of an action
