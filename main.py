@@ -314,8 +314,7 @@ if __name__ == '__main__':
             constants.Commands.IO.SERIAL_LOOKUP : (serial_lookup_dict, ()),
             constants.Commands.Calculation.HANDLER_LOOKUP : (handler_lookup_dict, ()),
             constants.Commands.Main.POPUP_MESSAGE : (popup_message, ()),
-            #Agri Code
-            constants.Commands.Main.SETTINGS_LOAD_WARNING : (lambda message: GUI.notify_user(message, "warning"), ()),
+            constants.Commands.Main.SETTINGS_LOAD_WARNING : (lambda message: GUI.notify_user(message, "warning"), ()) #Agri Code
         })
 
         return main_lookup, LJ_lookup, serial_lookup, handler_lookup

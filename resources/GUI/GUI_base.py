@@ -144,7 +144,7 @@ class GUIBase(GUIElement):
 
         #Track critical alerts that are not resolved
         # Each alert will have a unique id so it doesn't keep spamming the same error
-        self.active_alerts = {}
+        self.active_limit_alerts = set() # 
         #--------------------------
 
         #self.width_small_character = 6.5
@@ -417,7 +417,7 @@ class GUIBase(GUIElement):
         #-Agri code
         warning = self.Main_Settings.load_settings()
         
-        self.Main_Settings.load_settings()
+        #self.Main_Settings.load_settings()
 
         self.Main_to_IO_Pipe.setup_pipe_send(constants.Commands.Settings.SETTINGS_LOAD)
         self.Main_to_Cal_Pipe.setup_pipe_send(constants.Commands.Settings.SETTINGS_LOAD)
@@ -435,7 +435,7 @@ class GUIBase(GUIElement):
          #-Agri code
         warning = self.Main_Settings.load_settings(default=True)
 
-        self.Main_Settings.load_settings(default=True)
+        #self.Main_Settings.load_settings(default=True)
 
         self.Main_to_IO_Pipe.setup_pipe_send(constants.Commands.Settings.SETTINGS_LOAD_DEFAULT)
         self.Main_to_Cal_Pipe.setup_pipe_send(constants.Commands.Settings.SETTINGS_LOAD_DEFAULT)
@@ -493,7 +493,7 @@ class GUIBase(GUIElement):
         #Agri code
         warning = self.Main_Settings.load_settings(os.path.join(file_path, constants.Settings.Main.JSON_LOC.split('\\')[-1]))
         
-        self.Main_Settings.load_settings(os.path.join(file_path, constants.Settings.Main.JSON_LOC.split('\\')[-1]))
+        #self.Main_Settings.load_settings(os.path.join(file_path, constants.Settings.Main.JSON_LOC.split('\\')[-1]))
 
         self.Main_to_IO_Pipe.setup_pipe_send(constants.Commands.Settings.SETTINGS_LOAD_CUSTOM, os.path.join(file_path, constants.Settings.IO.JSON_LOC.split('\\')[-1]))
         self.Main_to_Cal_Pipe.setup_pipe_send(constants.Commands.Settings.SETTINGS_LOAD_CUSTOM, os.path.join(file_path, constants.Settings.Calculations.JSON_LOC.split('\\')[-1]))

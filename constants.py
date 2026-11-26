@@ -316,6 +316,8 @@ class Commands:
 		# 1000 Series commands are main commands
 		# 1XX = Info / Error Commands
 		POPUP_MESSAGE : int = 1100
+		#agri code
+		SETTINGS_LOAD_WARNING: int = 1101
 		
 
 	# 2000 Series commands are IO loop commands
