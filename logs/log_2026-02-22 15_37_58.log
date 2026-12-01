@@ -1,0 +1,10 @@
+2026-02-22 15:37:57,871 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-02-22 15:37:57,876 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-02-22 15:37:57,877 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-02-22 15:37:57,881 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-02-22 15:37:58,080 Calculation Process INFO     Calculations Process Started! 
+2026-02-22 15:38:00,214 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-02-22 15:38:00,214 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-02-22 15:38:00,214 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-02-22 15:38:00,848 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-02-22 15:38:00,913 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

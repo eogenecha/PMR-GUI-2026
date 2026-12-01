@@ -1,0 +1,79 @@
+2026-10-23 10:28:57,803 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-10-23 10:28:57,816 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-10-23 10:28:57,816 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-10-23 10:28:57,826 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-10-23 10:28:58,110 Calculation Process INFO     Calculations Process Started! 
+2026-10-23 10:28:58,178 IO Process INFO     IO Process Started! 
+2026-10-23 10:29:01,059 MainProcess WARNING  Exception:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\utilities\settings.py", line 97, in load_settings
+    setattr(self.class_groups[obj_instance_name], attr, val)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\GUI\elements\serial.py", line 181, in COM_port
+    del self.serial_lookup_dict[self._COM_port]
+        ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'COM5'
+ 
+Class: Pre-F Pres may not exist in the current scope but is saved in the json file, manually delete it from the json file or save the current settings 
+2026-10-23 10:29:01,062 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-10-23 10:29:01,062 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-10-23 10:29:01,062 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-10-23 10:29:02,834 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-10-23 10:29:02,960 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-10-23 10:29:02,979 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-10-23 10:29:02,984 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-10-23 10:29:03,074 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:03,183 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:03,185 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:03,284 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:03,286 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:03,385 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:03,389 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:03,484 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:03,573 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:03,684 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:03,685 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:03,783 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:03,786 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:03,884 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:03,887 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:03,984 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:03,989 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:04,085 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:04,172 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:04,283 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:04,285 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:04,384 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:04,386 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:04,483 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:04,487 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:04,584 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:04,672 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:04,780 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:04,781 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:04,883 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-10-23 10:29:04,885 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:04,914 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-10-23 10:29:05,025 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-10-23 10:29:05,154 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-10-23 10:29:05,155 IO Process CRITICAL 'COM5' 
+Note: Likely COM Port attempting to close does not exist, this can occour on initialization from multiple initializations of the COM port from loading settings 
+2026-10-23 10:29:05,157 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-10-23 10:29:05,221 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-10-23 10:29:05,249 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

@@ -1,0 +1,21 @@
+2026-03-07 12:43:49,245 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-03-07 12:43:49,250 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-03-07 12:43:49,251 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-03-07 12:43:49,256 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-03-07 12:43:49,458 Calculation Process INFO     Calculations Process Started! 
+2026-03-07 12:43:49,503 IO Process INFO     IO Process Started! 
+2026-03-07 12:43:51,713 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-03-07 12:43:51,714 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-03-07 12:43:51,714 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-03-07 12:43:53,525 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-03-07 12:43:53,642 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:43:53,649 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-03-07 12:43:53,653 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-03-07 12:43:53,659 IO Process INFO     Serial Device on COM Port:  COM4 Opened Sucessfully 
+2026-03-07 12:44:01,084 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-03-07 12:44:07,019 MainProcess INFO     Settings Saved 
+2026-03-07 12:44:12,637 MainProcess INFO     Settings Saved 
+2026-03-07 12:44:29,464 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-03-07 12:44:29,522 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

@@ -1,0 +1,79 @@
+2026-11-11 13:42:43,144 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-11 13:42:43,156 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-11 13:42:43,159 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-11 13:42:43,168 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-11 13:42:43,425 Calculation Process INFO     Calculations Process Started! 
+2026-11-11 13:42:43,514 IO Process INFO     IO Process Started! 
+2026-11-11 13:42:46,327 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-11 13:42:46,328 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-11 13:42:46,328 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-11 13:42:47,998 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-11-11 13:42:48,120 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-11-11 13:42:48,141 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-11-11 13:42:48,145 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-11-11 13:42:48,151 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-11-11 13:42:48,349 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:48,446 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:48,550 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:48,739 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:48,851 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:48,947 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:49,139 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:49,240 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:49,348 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:49,443 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:49,550 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:49,638 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:49,847 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:49,937 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:50,040 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:50,148 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:50,339 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:50,443 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:50,551 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:50,648 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:50,760 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:50,854 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:51,046 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:51,155 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:51,251 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:51,349 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:51,447 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:51,554 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:42:51,584 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-11-11 13:42:51,698 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-11-11 13:42:51,813 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-11-11 13:42:51,815 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-11-11 13:42:51,817 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-11-11 13:42:51,894 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-11 13:42:51,925 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

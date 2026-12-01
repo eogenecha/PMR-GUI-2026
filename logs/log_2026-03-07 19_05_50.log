@@ -1,0 +1,23 @@
+2026-03-07 19:05:50,746 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-03-07 19:05:50,751 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-03-07 19:05:50,751 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-03-07 19:05:50,757 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-03-07 19:05:50,930 Calculation Process INFO     Calculations Process Started! 
+2026-03-07 19:05:50,966 IO Process INFO     IO Process Started! 
+2026-03-07 19:05:53,288 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-03-07 19:05:53,289 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-03-07 19:05:53,289 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-03-07 19:05:55,220 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-03-07 19:05:55,341 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 19:05:55,355 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-03-07 19:05:55,359 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-03-07 19:05:55,363 IO Process INFO     Serial Device on COM Port:  COM4 Opened Sucessfully 
+2026-03-07 19:06:12,865 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-03-07 19:06:12,972 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 19:06:13,082 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-03-07 19:06:13,083 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-03-07 19:06:13,084 IO Process INFO     Serial Device on COM Port:  COM4 Closed Sucessfully 
+2026-03-07 19:06:13,107 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-03-07 19:06:13,122 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

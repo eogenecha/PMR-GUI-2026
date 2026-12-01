@@ -1,0 +1,2447 @@
+2026-11-11 13:50:04,800 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-11 13:50:04,818 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-11 13:50:04,819 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-11 13:50:04,830 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-11 13:50:05,131 Calculation Process INFO     Calculations Process Started! 
+2026-11-11 13:50:05,230 IO Process INFO     IO Process Started! 
+2026-11-11 13:50:08,061 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-11 13:50:08,062 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-11 13:50:08,062 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-11 13:50:09,736 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-11-11 13:50:09,856 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-11-11 13:50:09,864 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-11-11 13:50:09,870 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-11-11 13:50:09,878 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-11-11 13:50:12,081 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: LJM library error code 1239 LJME_RECONNECT_FAILED
+ 
+2026-11-11 13:50:12,081 IO Process CRITICAL LabJack DISCONNECTED on handle:  1 . Check the USB cable and USB hub power 
+2026-11-11 13:50:18,082 IO Process WARNING  LabJack reconnected on handle:  1 . Outputs (PWM, DIO, etc...) are back at defaults until written again 
+2026-11-11 13:50:18,159 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:18,236 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:18,306 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:18,376 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:18,446 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:18,516 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:18,586 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:18,656 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:18,726 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:18,797 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:18,876 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:18,946 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,016 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,086 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,156 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,226 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,296 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,366 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,446 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,516 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,585 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,656 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,726 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,795 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,865 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:19,935 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,005 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,075 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,145 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,215 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,285 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,355 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,425 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,495 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,565 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,635 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,705 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,775 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,845 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,915 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:20,985 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,055 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,125 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,205 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,284 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,354 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,424 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,494 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,565 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,634 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,705 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,774 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,844 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,914 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:21,984 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,054 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,134 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,205 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,274 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,344 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,414 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,494 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,564 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,634 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,704 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,773 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,844 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,914 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:22,984 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,054 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,123 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,193 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,264 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,333 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,403 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,473 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,543 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,614 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,683 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,753 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,823 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,893 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:23,963 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,033 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,103 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,173 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,243 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,313 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,383 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,453 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,523 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,593 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,662 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,732 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,803 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,874 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:24,953 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,022 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,092 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,163 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,232 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,302 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,372 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,442 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,523 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,592 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,662 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,732 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,802 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,872 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:25,942 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,012 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,082 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,152 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,222 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,292 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,362 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,432 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,502 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,571 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,641 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,715 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,792 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,871 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:26,941 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,011 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,081 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,151 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,221 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,294 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,371 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,441 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,511 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,581 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,651 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,721 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,791 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,861 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:27,931 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,011 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,081 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,151 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,220 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,291 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,361 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,430 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,500 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,570 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,640 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,710 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,780 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,850 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,920 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:28,990 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,060 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,130 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,200 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,270 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,340 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,410 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,479 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,550 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,620 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,690 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,760 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,830 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,900 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:29,970 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,040 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,109 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,179 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,249 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,320 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,389 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,459 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,529 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,599 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,669 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,739 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,809 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,879 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:30,949 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,019 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,089 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,159 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,229 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,299 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,369 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,439 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,508 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,579 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,648 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,719 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,788 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,859 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,928 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:31,998 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,068 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,138 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,208 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,278 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,348 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,418 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,488 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,558 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,628 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,698 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,768 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,838 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,908 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:32,977 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,048 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,118 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,188 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,257 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,327 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,398 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,468 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,538 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,607 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,677 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,747 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,817 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,887 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:33,957 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,027 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,097 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,167 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,237 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,307 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,377 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,447 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,517 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,587 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,657 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,727 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,796 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,867 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:34,937 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,007 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,076 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,147 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,217 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,286 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,356 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,426 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,496 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,566 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,636 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,706 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,776 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,846 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,917 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:35,986 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,056 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,126 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,196 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,266 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,336 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,406 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,476 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,546 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,616 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,686 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,756 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,826 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,896 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:36,966 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,035 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,105 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,175 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,245 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,315 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,385 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,455 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,526 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,595 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,665 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,735 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,805 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,876 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:37,955 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,025 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,095 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,165 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,235 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,305 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,375 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,445 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,515 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,585 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,655 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,725 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,795 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,864 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:38,934 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,004 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,075 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,144 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,214 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,284 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,354 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,424 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,494 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,566 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,644 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,714 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,784 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,854 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,924 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:39,994 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,063 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,134 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,204 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,274 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,344 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,413 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,484 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,554 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,623 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,694 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,763 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,834 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,903 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:40,973 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,043 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,113 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,183 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,253 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,323 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,394 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,473 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,543 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,613 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,683 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,752 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,824 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,903 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:41,973 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:42,043 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:42,112 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:42,183 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:42,252 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:42,322 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:42,393 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: Address 7006, LJM library error code 2583 AIN_EF_CHANNEL_INACTIVE
+ 
+2026-11-11 13:50:42,427 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-11-11 13:50:42,546 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-11-11 13:50:42,666 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-11-11 13:50:42,668 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-11-11 13:50:42,669 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-11-11 13:50:42,745 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-11 13:50:42,776 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

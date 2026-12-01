@@ -1,0 +1,27 @@
+2026-11-26 13:18:20,043 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-26 13:18:20,056 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-26 13:18:20,056 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-26 13:18:20,067 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-26 13:18:20,522 Calculation Process INFO     Calculations Process Started! 
+2026-11-26 13:18:20,650 IO Process INFO     IO Process Started! 
+2026-11-26 13:18:23,887 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-26 13:18:23,887 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-26 13:18:23,888 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-26 13:18:25,836 IO Process CRITICAL Exception:  Traceback (most recent call last):
+  File "c:\Users\eogen\Documents\GitHub\PMR-GUI-2026\resources\inputoutput\labjack_commander.py", line 333, in open_LJ
+    self.handle = ljm.openS(device_type, connection_type, identifier)  # T8 device, Any connection, Any identifiers
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\eogen\Documents\GitHub\PMR-GUI-2026\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 342, in openS
+    raise LJMError(error)
+labjack.ljm.ljm.LJMError: LJM library error code 1298 LJME_ATTR_LOAD_COMM_FAILURE
+ Likely could not find a Labjack to open, check the USB is plugged in on both ends and the USB Hub has power. The LabJack may also be in use by another program 
+2026-11-26 13:18:25,857 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-11-26 13:18:25,877 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-11-26 13:18:25,882 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-11-26 13:18:25,887 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-11-26 13:20:37,520 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-11-26 13:20:37,633 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-11-26 13:20:37,634 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-11-26 13:20:37,637 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-11-26 13:20:37,766 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-26 13:20:37,929 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

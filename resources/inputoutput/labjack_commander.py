@@ -76,6 +76,10 @@ class LJCommand(GUIHelper):
 
         self.lookup_assignment(LOOKUP_DICT)
 
+        #New code
+        self.open_requested  = False
+        self.open_args = ("T8", "USB", "ANY")
+
     def _define_settings(self):
         """
         This is where the settings for the GUI Helper is defined so it can be modified without
@@ -269,8 +273,16 @@ class LJCommand(GUIHelper):
         Heartbeat: reads a cheap register to see if the LabJack is still there.
         LJM auto-reconnects the same handle on replug, so this also detects reconnects.
         """
-        if self.test or not self.LJ_open or not hasattr(self, 'handle'):
+        if self.test or not self.open_requested:
+            return 
+        if not hasattr(self, 'handle'):
+        #First open failed: keep retrying quietly 
+            if time.time() - self.heartbeat_t_last >= 3 * self.heartbeat_period:
+                #First open failed: keep retrying quietly every 3s
+                self.heartbeat_t_last = time.time()
+                self.open_LJ(*self.open_args, quiet=True)
             return
+
 
         # Unplugged reads can block for the LJM timeout, so retry less often while disconnected
         period = self.heartbeat_period if self.connection else 3 * self.heartbeat_period
@@ -301,6 +313,8 @@ class LJCommand(GUIHelper):
         :param handles: Handles of the open labjacks to be closed
         :type handles: tuple[int, ...]
         """
+        #New code
+        self.open_requested = False # closed  on purpose so stop retrying
         if not self.test:
             try:
                 ljm.close(handle)
@@ -316,7 +330,7 @@ class LJCommand(GUIHelper):
                 self.logger.log(self.logger.CRITICAL, "Exception: ", traceback.format_exc(), "LabJack with Device Handle:", handle, "Did not Close Sucessfully. LabJack may not have been open")
     
 
-    def open_LJ(self, device_type : str = "T8", connection_type : str = "USB", identifier : str = "ANY"):
+    def open_LJ(self, device_type : str = "T8", connection_type : str = "USB", identifier : str = "ANY", quiet : bool = False):
         """
         open_LJ opens a labjack using the provided parameters
         
@@ -328,6 +342,9 @@ class LJCommand(GUIHelper):
         :type identifier: str
         
         """
+        #New code
+        self.open_requested = True
+        self.open_args = (device_type,connection_type,identifier)
         if not self.test:
             try:
                 self.handle = ljm.openS(device_type, connection_type, identifier)  # T8 device, Any connection, Any identifiers
@@ -347,8 +364,9 @@ class LJCommand(GUIHelper):
                 self.connection = True
                 self.LJ_open = True
             except Exception as e:
-                self.printer("Exception: ", traceback.format_exc(), "Likely could not find a Labjack to open, check the USB is plugged in on both ends and the USB Hub has power. The LabJack may also be in use by another program")
-                self.logger.log(self.logger.CRITICAL, "Exception: ", traceback.format_exc(), "Likely could not find a Labjack to open, check the USB is plugged in on both ends and the USB Hub has power. The LabJack may also be in use by another program")
+                if not quiet:# new code
+                    self.printer("Exception: ", traceback.format_exc(), "Likely could not find a Labjack to open, check the USB is plugged in on both ends and the USB Hub has power. The LabJack may also be in use by another program")
+                    self.logger.log(self.logger.CRITICAL, "Exception: ", traceback.format_exc(), "Likely could not find a Labjack to open, check the USB is plugged in on both ends and the USB Hub has power. The LabJack may also be in use by another program")
     
         else:
             self.handle = 1

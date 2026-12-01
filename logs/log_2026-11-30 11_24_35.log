@@ -1,0 +1,1405 @@
+2026-11-30 11:24:35,037 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-30 11:24:35,048 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-30 11:24:35,049 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-30 11:24:35,059 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-30 11:24:35,348 Calculation Process INFO     Calculations Process Started! 
+2026-11-30 11:24:35,458 IO Process INFO     IO Process Started! 
+2026-11-30 11:24:38,199 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-30 11:24:38,200 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-30 11:24:38,200 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-30 11:24:39,921 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-11-30 11:24:40,042 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-11-30 11:24:40,061 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-11-30 11:24:40,066 IO Process INFO     Serial Device on COM Port:  COM12 Opened Sucessfully 
+2026-11-30 11:24:40,071 IO Process INFO     Serial Device on COM Port:  COM11 Opened Sucessfully 
+2026-11-30 11:24:40,378 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:40,393 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:40,500 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:40,515 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:40,615 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:40,630 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:40,725 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:40,741 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:40,848 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:40,857 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:40,956 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:40,972 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,080 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,096 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,190 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,205 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,305 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,315 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,406 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,423 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,526 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,541 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,644 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,661 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,755 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,771 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,866 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,882 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:41,994 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,010 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,095 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,112 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,215 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,231 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,334 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,350 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,442 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,458 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,560 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,576 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,671 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,683 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,779 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,795 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,886 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,903 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:42,998 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,013 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,115 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,131 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,236 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,252 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,361 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,377 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,470 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,488 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,586 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,602 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,707 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,723 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,825 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,841 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,950 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:43,966 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,067 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,083 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,178 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,197 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,299 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,315 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,416 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,431 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,534 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,550 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,653 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,668 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,772 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,789 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,884 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:44,899 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,002 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,018 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,111 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,127 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,213 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,229 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,330 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,346 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,441 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,456 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,552 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,565 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,659 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,675 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,771 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,780 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,880 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:45,896 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,005 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,021 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,130 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,146 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,256 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,271 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,381 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,397 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,505 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,516 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,617 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,633 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,734 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,749 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,845 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,861 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,955 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:46,971 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,074 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,089 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,182 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,198 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,303 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,318 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,422 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,438 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,541 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,556 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,650 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,666 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,753 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,769 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,870 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,886 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,976 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:47,986 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,176 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,193 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,289 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,305 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,398 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,414 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,511 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,527 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,629 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,645 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,733 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,749 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,852 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,868 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,968 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:48,984 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,078 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,094 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,187 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,203 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,295 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,320 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,424 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,440 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,548 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,564 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,651 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,667 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,761 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,777 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,872 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,880 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,977 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:49,993 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,087 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,103 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,201 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,216 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,310 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,325 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,415 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,431 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,529 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,544 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,644 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,659 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,762 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,778 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,871 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,877 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,977 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:50,988 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,086 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,092 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,193 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,202 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,305 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,315 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,403 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,419 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,519 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,534 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,621 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,637 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,742 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,758 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,859 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,875 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,969 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:51,985 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,080 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,096 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,192 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,208 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,312 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,328 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,430 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,446 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,541 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,557 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,665 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,681 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,776 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,791 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,894 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:52,910 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,013 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,029 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,128 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,144 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,239 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,247 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,345 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,361 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,455 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,471 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,564 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,580 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,679 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,694 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,803 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,819 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,924 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:53,939 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,034 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,050 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,143 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,159 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,262 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,279 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,383 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,398 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,499 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,514 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,615 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,630 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,738 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,755 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,853 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,870 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,960 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:54,976 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,075 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,083 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,180 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,188 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,289 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,295 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,401 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,416 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,513 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,529 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,624 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,632 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,742 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,758 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,851 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,868 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,966 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:55,982 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,082 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,098 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,199 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,214 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,310 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,325 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,421 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,436 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,531 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,546 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,642 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,659 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,753 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,769 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,873 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,888 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:56,993 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,009 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,105 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,121 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,231 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,247 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,346 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,361 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,472 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,488 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,589 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,605 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,698 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,714 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,808 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,824 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,921 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:57,937 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,033 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,049 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,162 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,178 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,279 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,294 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,394 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,410 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,508 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,523 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,623 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,639 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,750 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,768 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,869 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,886 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:58,992 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,008 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,110 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,127 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,231 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,246 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,348 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,364 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,471 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,487 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,585 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,602 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,709 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,724 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,828 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,843 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,942 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:24:59,958 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,063 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,078 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,175 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,191 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,294 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,311 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,420 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,436 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,537 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,552 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,655 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,670 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,781 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,796 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,890 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,906 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:00,995 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,010 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,106 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,122 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,218 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,234 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,326 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,342 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,446 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,462 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,568 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,584 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,683 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,699 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,785 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,801 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,897 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:01,913 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,006 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,022 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,115 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,131 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,225 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,241 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,335 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,350 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,446 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,462 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,562 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,578 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,676 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,693 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,786 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,802 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,894 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:02,910 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,004 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,020 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,114 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,130 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,223 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,239 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,334 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,350 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,446 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,462 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,557 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,572 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,672 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,688 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,779 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,795 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,890 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:03,906 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,000 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,016 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,108 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,124 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,217 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,232 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,332 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,348 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,457 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,472 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,578 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,593 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,687 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,703 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,803 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,819 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,928 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:04,943 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,037 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,053 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,156 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,172 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,266 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,281 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,377 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,393 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,486 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,502 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,601 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,616 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,713 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,728 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,837 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,853 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,945 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:05,960 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,053 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,069 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,161 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,178 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,271 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,287 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,384 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,400 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,506 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,522 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,619 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,635 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,730 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,746 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,851 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,867 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,962 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:06,978 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,071 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,087 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,182 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,198 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,292 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,308 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,412 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,427 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,529 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,545 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,639 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,655 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,752 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,768 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,861 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,877 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,982 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:07,998 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,091 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,107 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,203 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,219 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,316 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,333 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,425 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,441 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,536 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,552 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,645 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,661 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,755 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,771 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,862 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,878 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,974 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:08,990 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,092 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,107 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,203 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,219 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,320 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,336 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,432 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,448 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,550 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,565 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,662 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,678 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,772 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,788 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,884 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:09,900 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,003 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,019 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,116 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,132 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,223 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,239 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,344 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,360 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,453 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,469 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,561 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,577 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,669 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,685 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,793 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,809 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,912 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:10,928 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,023 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,038 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,133 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,149 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,244 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,260 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,350 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,365 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,459 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,475 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,571 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,587 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,682 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,698 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,793 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,809 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,904 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:11,919 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,017 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,033 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,125 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,142 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,236 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,252 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,350 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,366 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,466 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,482 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,571 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,587 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,688 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,704 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,801 IO Process ERROR    The Serial Device on COM Port:  COM12 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,817 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,844 IO Process INFO     Serial Device on COM Port:  COM12 Closed Sucessfully 
+2026-11-30 11:25:12,845 IO Process CRITICAL could not open port 'COM11': PermissionError(13, 'Access is denied.', None, 5) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-11-30 11:25:12,934 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:12,935 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:13,030 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:13,036 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:13,136 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:13,137 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:13,232 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:13,239 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:13,337 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:13,340 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:13,432 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:13,441 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:13,538 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:13,543 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:13,642 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:13,727 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:13,839 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:13,841 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:13,941 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:13,942 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:14,037 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:14,043 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:14,142 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:14,227 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:14,338 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:14,339 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:14,434 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:14,441 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:14,529 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:14,542 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:14,635 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:14,726 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:14,839 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:14,840 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:14,926 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:14,942 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:15,039 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:15,126 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:15,234 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:15,235 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:15,330 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:15,337 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:15,433 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:15,439 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:15,538 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:15,541 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:15,633 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:15,642 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:15,731 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:15,826 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:15,929 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:15,930 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:16,038 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:16,039 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:16,134 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:16,140 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:16,239 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:16,325 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:16,435 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:16,436 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:16,530 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:16,537 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:16,636 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:16,639 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:16,732 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:16,740 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:16,837 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:16,841 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:16,934 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:17,025 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:17,129 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:17,130 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:17,225 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:17,232 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:17,330 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:17,333 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:17,426 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:17,435 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:17,538 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:17,539 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:17,635 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:17,640 IO Process ERROR    SerialCommander: COM Port: COM12  does not exist to autowrite to 
+2026-11-30 11:25:17,740 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:17,745 IO Process INFO     Serial Device on COM Port:  COM12 Opened Sucessfully 
+2026-11-30 11:25:17,938 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:18,037 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:18,134 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:18,239 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:18,347 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:18,446 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:18,534 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:18,750 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:18,850 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:18,954 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:19,051 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:19,148 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:19,259 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:19,357 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:19,554 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:19,650 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:19,745 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:19,856 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:19,954 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:20,150 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:20,246 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:20,343 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:20,453 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:20,551 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:20,648 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:20,752 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:20,945 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:21,044 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:21,154 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:21,253 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:21,350 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:21,448 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:21,655 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:21,750 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:21,859 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:21,954 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:22,057 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:22,156 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:22,260 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:22,357 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:22,469 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:22,565 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:22,675 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:22,772 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:22,871 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:23,071 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:23,168 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:23,272 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:23,367 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:23,463 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:23,670 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:23,765 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:23,861 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:23,962 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:24,074 IO Process ERROR    The Serial Device on COM Port:  COM11 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-30 11:25:24,076 IO Process INFO     Serial Device on COM Port:  COM11 Closed Sucessfully 
+2026-11-30 11:25:24,081 IO Process INFO     Serial Device on COM Port:  COM11 Opened Sucessfully 
+2026-11-30 11:25:54,141 MainProcess INFO     Settings Saved 
+2026-11-30 11:32:21,799 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-11-30 11:32:21,909 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-11-30 11:32:22,024 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-11-30 11:32:22,025 IO Process INFO     Serial Device on COM Port:  COM12 Closed Sucessfully 
+2026-11-30 11:32:22,027 IO Process INFO     Serial Device on COM Port:  COM11 Closed Sucessfully 
+2026-11-30 11:32:22,091 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-30 11:32:22,120 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

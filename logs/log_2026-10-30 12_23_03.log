@@ -1,0 +1,47 @@
+2026-10-30 12:23:03,099 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-10-30 12:23:03,108 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-10-30 12:23:03,108 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-10-30 12:23:03,120 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-10-30 12:23:03,366 Calculation Process INFO     Calculations Process Started! 
+2026-10-30 12:23:03,481 IO Process INFO     IO Process Started! 
+2026-10-30 12:23:06,766 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-10-30 12:23:06,767 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-10-30 12:23:06,767 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-10-30 12:23:08,589 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-10-30 12:23:08,714 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-10-30 12:23:08,722 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-10-30 12:23:08,730 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-10-30 12:23:08,737 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-10-30 12:23:59,850 MainProcess ERROR    Text Input for Registers to Read incorrect. Resetting to previous 
+2026-10-30 12:24:05,650 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-10-30 12:24:05,696 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-10-30 12:24:05,696 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(15), 1, 1) 
+2026-10-30 12:24:05,793 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(15), 1, 1) 
+2026-10-30 12:24:05,894 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(15), 1, 1) 
+2026-10-30 12:24:05,996 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(15), 1, 1) 
+2026-10-30 12:24:06,097 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(15), 1, 1) 
+2026-10-30 12:24:06,199 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(15), 1, 1) 
+2026-10-30 12:24:06,300 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(15), 1, 1) 
+2026-10-30 12:24:06,418 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(15), 1, 1) 
+2026-10-30 12:24:06,523 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(15), 1, 1) 
+2026-10-30 12:24:06,618 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-10-30 12:24:06,625 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 2 
+2026-10-30 12:24:12,518 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-10-30 12:24:13,542 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-10-30 12:24:45,284 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-10-30 12:24:45,828 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-10-30 12:24:48,332 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-10-30 12:24:48,390 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

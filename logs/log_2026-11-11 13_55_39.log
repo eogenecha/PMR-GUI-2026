@@ -1,0 +1,56 @@
+2026-11-11 13:55:38,735 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-11 13:55:38,746 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-11 13:55:38,747 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-11 13:55:38,760 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-11 13:55:38,736 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-11 13:55:38,747 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-11 13:55:38,748 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-11 13:55:38,762 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-11 13:55:38,744 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-11 13:55:38,758 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-11 13:55:38,759 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-11 13:55:38,775 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-11 13:55:38,742 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-11 13:55:38,755 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-11 13:55:38,758 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-11 13:55:38,774 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-11 13:55:39,524 Calculation Process INFO     Calculations Process Started! 
+2026-11-11 13:55:39,533 Calculation Process INFO     Calculations Process Started! 
+2026-11-11 13:55:39,576 Calculation Process INFO     Calculations Process Started! 
+2026-11-11 13:55:39,594 Calculation Process INFO     Calculations Process Started! 
+2026-11-11 13:55:39,622 IO Process INFO     IO Process Started! 
+2026-11-11 13:55:39,656 IO Process INFO     IO Process Started! 
+2026-11-11 13:55:39,692 IO Process INFO     IO Process Started! 
+2026-11-11 13:55:39,750 IO Process INFO     IO Process Started! 
+2026-11-11 13:55:46,931 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-11 13:55:46,936 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-11 13:55:47,044 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-11 13:55:47,052 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-11 13:55:47,077 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-11 13:55:47,079 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-11 13:55:47,179 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-11 13:55:47,181 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-11 13:55:47,080 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-11 13:55:46,941 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-11 13:55:47,182 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-11 13:55:51,999 MainProcess WARNING  Pipe and Process for: IO Process Failed to Close Normally 
+Trying to kill the process, NOTE: this may corrupt communications between proceeses 
+2026-11-11 13:55:52,029 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-11 13:55:52,143 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 
+2026-11-11 13:55:52,292 MainProcess WARNING  Pipe and Process for: IO Process Failed to Close Normally 
+Trying to kill the process, NOTE: this may corrupt communications between proceeses 
+2026-11-11 13:55:52,321 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-11 13:55:52,424 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 
+2026-11-11 13:55:53,185 MainProcess WARNING  Pipe and Process for: IO Process Failed to Close Normally 
+Trying to kill the process, NOTE: this may corrupt communications between proceeses 
+2026-11-11 13:55:53,210 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-11-11 13:55:53,233 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-11 13:55:53,343 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-11-11 13:55:53,362 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 
+2026-11-11 13:55:53,365 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-11-11 13:55:53,370 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-11-11 13:55:53,376 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-11-11 13:55:53,851 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-11 13:55:53,915 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

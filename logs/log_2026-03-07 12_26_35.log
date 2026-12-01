@@ -1,0 +1,273 @@
+2026-03-07 12:26:35,305 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-03-07 12:26:35,310 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-03-07 12:26:35,311 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-03-07 12:26:35,317 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-03-07 12:26:35,535 Calculation Process INFO     Calculations Process Started! 
+2026-03-07 12:26:35,592 IO Process INFO     IO Process Started! 
+2026-03-07 12:26:37,884 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-03-07 12:26:37,884 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-03-07 12:26:37,884 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-03-07 12:26:39,723 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-03-07 12:26:39,844 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:26:39,857 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-03-07 12:26:39,861 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-03-07 12:26:39,866 IO Process INFO     Serial Device on COM Port:  COM4 Opened Sucessfully 
+2026-03-07 12:29:06,538 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:29:06,552 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:29:07,947 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:29:07,961 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:29:08,158 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:29:08,168 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:29:08,369 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:29:08,378 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:29:08,586 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:29:08,600 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:29:08,795 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:29:08,808 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:29:09,005 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:29:09,016 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:29:09,214 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:29:09,224 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:29:09,422 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:29:09,432 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:29:16,228 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:29:16,247 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:29:17,432 IO Process ERROR    The Serial Device on COM Port:  COM3 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:29:18,525 IO Process ERROR    The Serial Device on COM Port:  COM3 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:29:19,615 IO Process ERROR    The Serial Device on COM Port:  COM3 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:29:20,695 IO Process ERROR    The Serial Device on COM Port:  COM3 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:29:21,808 IO Process ERROR    The Serial Device on COM Port:  COM3 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:29:22,903 IO Process ERROR    The Serial Device on COM Port:  COM3 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:29:24,010 IO Process ERROR    The Serial Device on COM Port:  COM3 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:29:25,104 IO Process ERROR    The Serial Device on COM Port:  COM3 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:29:26,217 IO Process ERROR    The Serial Device on COM Port:  COM3 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:29:27,321 IO Process ERROR    The Serial Device on COM Port:  COM3 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:29:28,420 IO Process ERROR    The Serial Device on COM Port:  COM3 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:29:29,499 IO Process ERROR    The Serial Device on COM Port:  COM3 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:29:29,605 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:29:29,618 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:29:30,805 IO Process ERROR    The Serial Device on COM Port:  COM3 Recieved Partial data back due to timeout, or the incorrect data:  b'\x96\x96\x81\x81\xc8\x80\x80@S\x90\x02\x08\x08\x08\x08\x08\x08\x08\x08\x00\x04\x04\x04D' 
+This may be due to too fast an autoread rate 
+2026-03-07 12:29:31,894 IO Process ERROR    The Serial Device on COM Port:  COM3 Recieved Partial data back due to timeout, or the incorrect data:  b'\x96\x96\x81\x81\xc8\x80\x80@S\x90\x02\x08\x08\x08\x08\x08\x08\x08\x08\x00\x04\x04\x04D' 
+This may be due to too fast an autoread rate 
+2026-03-07 12:29:32,975 IO Process ERROR    The Serial Device on COM Port:  COM3 Recieved Partial data back due to timeout, or the incorrect data:  b'\x96\x96\x81\x81\xc8\x80\x80@S\x90\n\x08\x08\x08\x08\x08\x08\x08\x08\x00\x04\x04\x04D' 
+This may be due to too fast an autoread rate 
+2026-03-07 12:29:34,054 IO Process ERROR    The Serial Device on COM Port:  COM3 Recieved Partial data back due to timeout, or the incorrect data:  b'\x16\x96\x81\x81\xc8\x80\x80@S\x90\n\x08\x08\x08\x08\x08\x08\x08\x08\x00\x04\x04\x04D' 
+This may be due to too fast an autoread rate 
+2026-03-07 12:29:35,144 IO Process ERROR    The Serial Device on COM Port:  COM3 Recieved Partial data back due to timeout, or the incorrect data:  b'\x96\x96\x81\x81\xc8\x80\x80@\xd3\x90\x02\x08\x08\x08\x08\x08\x08\x08\x08\x08\x04\x04\x04D' 
+This may be due to too fast an autoread rate 
+2026-03-07 12:29:36,223 IO Process ERROR    The Serial Device on COM Port:  COM3 Recieved Partial data back due to timeout, or the incorrect data:  b'\x96\x96\x81\x81\xc8\x80\x80@S\x90\n\x08\x08\x08\x08\x08\x08\x08\x08\x00\x04\x04\x04D' 
+This may be due to too fast an autoread rate 
+2026-03-07 12:29:36,331 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:29:36,354 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:30:23,024 MainProcess WARNING  Invalid command of:  COM4 with arguments:  b'\x02\x03\x04\x00\x00\x00\x00\xc93' Recieved through:  IO Parent Pipe 
+2026-03-07 12:30:23,025 IO Process INFO     Serial Device on COM Port:  COM4 Closed Sucessfully 
+2026-03-07 12:30:23,035 IO Process CRITICAL could not open port 'COM2': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-03-07 12:30:23,123 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:23,225 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:23,329 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:23,431 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:23,532 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:23,634 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:23,735 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:23,837 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:23,938 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:24,123 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:24,225 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:24,326 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:24,428 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:24,530 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:24,631 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:24,733 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:24,835 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:24,937 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:25,039 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:25,222 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:25,325 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:25,426 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:25,528 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:25,630 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:25,732 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:25,834 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:25,936 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:26,038 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:26,221 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:26,324 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:26,425 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:26,527 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:26,629 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:26,731 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:26,833 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:26,934 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:27,036 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:27,221 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:27,323 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:27,425 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:27,527 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:27,628 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:27,730 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:27,832 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:27,934 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:28,036 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:28,220 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:28,322 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:28,423 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:28,526 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:28,628 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:28,730 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:28,832 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:28,934 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:29,036 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:29,220 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:29,322 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:29,424 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:29,526 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:29,628 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:29,730 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:29,832 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:29,934 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:30,036 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:30,219 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:30,321 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:30,422 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:30,524 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:30,626 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:30,728 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:30,829 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:30,931 IO Process ERROR    SerialCommander: COM Port: COM4  does not exist to autowrite to 
+2026-03-07 12:30:31,023 IO Process CRITICAL 'COM2' 
+Note: Likely COM Port attempting to close does not exist, this can occour on initialization from multiple initializations of the COM port from loading settings 
+2026-03-07 12:30:31,029 IO Process INFO     Serial Device on COM Port:  COM4 Opened Sucessfully 
+2026-03-07 12:31:57,778 MainProcess ERROR    The  SerialCommander GUI Element does not support read() 
+2026-03-07 12:32:14,815 MainProcess ERROR    The  SerialCommander GUI Element does not support read() 
+2026-03-07 12:34:24,484 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:34:51,479 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:34:51,583 IO Process ERROR    The Serial Device on COM Port:  COM6 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-03-07 12:36:11,622 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-03-07 12:36:14,948 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-03-07 12:36:21,447 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-03-07 12:36:23,324 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-03-07 12:36:23,325 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-03-07 12:36:23,326 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(12), 1, 1) 
+2026-03-07 12:36:23,366 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(12), 1, 1) 
+2026-03-07 12:36:23,482 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(12), 1, 1) 
+2026-03-07 12:36:23,582 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(12), 1, 1) 
+2026-03-07 12:36:23,683 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(12), 1, 1) 
+2026-03-07 12:36:23,782 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(12), 1, 1) 
+2026-03-07 12:36:23,881 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(12), 1, 1) 
+2026-03-07 12:36:23,982 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(12), 1, 1) 
+2026-03-07 12:36:24,082 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(12), 1, 1) 
+2026-03-07 12:36:24,181 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(12), 1, 1) 
+2026-03-07 12:36:24,283 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(12), 1, 1) 
+2026-03-07 12:36:24,386 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(13), 1, 1) 
+2026-03-07 12:36:24,490 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(13), 1, 1) 
+2026-03-07 12:36:24,588 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(13), 1, 1) 
+2026-03-07 12:36:24,689 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(13), 1, 1) 
+2026-03-07 12:36:24,792 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(13), 1, 1) 
+2026-03-07 12:36:24,894 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(13), 1, 1) 
+2026-03-07 12:36:24,950 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-03-07 12:36:24,995 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(13), 1, 1) 
+2026-03-07 12:36:25,096 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(13), 1, 1) 
+2026-03-07 12:36:25,198 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(13), 1, 1) 
+2026-03-07 12:36:25,299 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(13), 1, 1) 
+2026-03-07 12:36:25,326 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-03-07 12:36:25,332 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 2 
+2026-03-07 12:36:29,850 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-03-07 12:36:29,851 IO Process INFO     LabJack with Device Handle: 2 Closed Sucessfully 
+2026-03-07 12:36:29,853 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(14), 1, 1) 
+2026-03-07 12:36:29,882 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(14), 1, 1) 
+2026-03-07 12:36:29,982 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(14), 1, 1) 
+2026-03-07 12:36:30,083 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(14), 1, 1) 
+2026-03-07 12:36:30,191 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(14), 1, 1) 
+2026-03-07 12:36:30,281 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-03-07 12:36:30,288 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 3 
+2026-03-07 12:38:03,246 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-03-07 12:38:03,248 IO Process INFO     LabJack with Device Handle: 3 Closed Sucessfully 
+2026-03-07 12:38:03,688 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-03-07 12:38:03,695 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 4 
+2026-03-07 12:39:07,339 MainProcess INFO     Settings Saved 
+2026-03-07 12:39:13,550 MainProcess INFO     Settings Loaded 
+2026-03-07 12:39:13,771 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:39:13,781 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:39:13,903 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-03-07 12:39:13,916 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-03-07 12:39:13,917 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-03-07 12:39:13,921 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-03-07 12:39:13,922 IO Process INFO     Serial Device on COM Port:  COM4 Closed Sucessfully 
+2026-03-07 12:39:13,927 IO Process INFO     Serial Device on COM Port:  COM4 Opened Sucessfully 
+2026-03-07 12:40:17,451 MainProcess INFO     Settings Loaded 
+2026-03-07 12:40:17,675 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:40:17,698 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:40:17,814 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-03-07 12:40:17,833 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-03-07 12:40:17,835 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-03-07 12:40:17,839 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-03-07 12:40:17,840 IO Process INFO     Serial Device on COM Port:  COM4 Closed Sucessfully 
+2026-03-07 12:40:17,845 IO Process INFO     Serial Device on COM Port:  COM4 Opened Sucessfully 
+2026-03-07 12:40:26,883 MainProcess INFO     Settings Loaded 
+2026-03-07 12:40:27,092 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:40:27,103 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 12:40:27,208 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-03-07 12:40:27,223 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-03-07 12:40:27,224 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-03-07 12:40:27,228 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-03-07 12:40:27,229 IO Process INFO     Serial Device on COM Port:  COM4 Closed Sucessfully 
+2026-03-07 12:40:27,234 IO Process INFO     Serial Device on COM Port:  COM4 Opened Sucessfully 
+2026-03-07 12:40:30,049 MainProcess INFO     Settings Saved 
+2026-03-07 12:40:34,853 IO Process INFO     LabJack with Device Handle: 4 Closed Sucessfully 
+2026-03-07 12:40:34,957 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 12:40:35,073 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-03-07 12:40:35,074 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-03-07 12:40:35,075 IO Process INFO     Serial Device on COM Port:  COM4 Closed Sucessfully 
+2026-03-07 12:40:35,114 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-03-07 12:40:35,135 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

@@ -1,0 +1,30 @@
+2026-11-11 13:39:44,446 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-11 13:39:44,458 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-11 13:39:44,459 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-11 13:39:44,474 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-11 13:39:44,830 Calculation Process INFO     Calculations Process Started! 
+2026-11-11 13:39:44,947 IO Process INFO     IO Process Started! 
+2026-11-11 13:39:47,768 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-11 13:39:47,768 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-11 13:39:47,768 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-11 13:39:49,391 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-11-11 13:39:49,506 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-11-11 13:39:49,528 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-11-11 13:39:49,533 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-11-11 13:39:49,538 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-11-11 13:40:20,413 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: LJM library error code 1239 LJME_RECONNECT_FAILED
+ 
+2026-11-11 13:40:20,414 IO Process CRITICAL LabJack DISCONNECTED on handle:  1 . Check the USB cable and USB hub power 
+2026-11-11 13:42:32,602 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-11-11 13:42:32,718 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-11-11 13:42:32,720 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-11-11 13:42:32,721 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-11-11 13:42:32,918 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-11 13:42:32,990 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

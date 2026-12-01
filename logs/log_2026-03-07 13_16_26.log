@@ -1,0 +1,29 @@
+2026-03-07 13:16:25,890 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-03-07 13:16:25,895 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-03-07 13:16:25,896 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-03-07 13:16:25,901 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-03-07 13:16:26,085 Calculation Process INFO     Calculations Process Started! 
+2026-03-07 13:16:26,125 IO Process INFO     IO Process Started! 
+2026-03-07 13:16:28,459 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-03-07 13:16:28,459 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-03-07 13:16:28,459 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-03-07 13:16:30,253 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-03-07 13:16:30,369 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 13:16:30,379 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-03-07 13:16:30,382 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-03-07 13:16:30,387 IO Process INFO     Serial Device on COM Port:  COM4 Opened Sucessfully 
+2026-03-07 13:16:32,168 MainProcess INFO     Pipe and Process for: Recorder Created Sucessfully 
+2026-03-07 13:16:32,174 MainProcess INFO     Pipe and Process for: Recorder Started Running 
+2026-03-07 13:16:32,175 MainProcess INFO     Recording :  Enabled 
+2026-03-07 13:16:32,351 Recorder   INFO     Recording Process Started! 
+2026-03-07 13:16:37,149 MainProcess INFO     Pipe and Process for: Recorder Closed Sucessfully 
+2026-03-07 13:16:37,149 MainProcess INFO     Recording :  Disabled 
+2026-03-07 13:16:40,293 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-03-07 13:16:40,407 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 13:16:40,533 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-03-07 13:16:40,534 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-03-07 13:16:40,536 IO Process INFO     Serial Device on COM Port:  COM4 Closed Sucessfully 
+2026-03-07 13:16:40,558 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-03-07 13:16:40,572 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

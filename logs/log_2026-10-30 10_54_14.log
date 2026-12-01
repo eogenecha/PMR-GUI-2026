@@ -1,0 +1,45 @@
+2026-10-30 10:54:14,223 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-10-30 10:54:14,239 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-10-30 10:54:14,239 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-10-30 10:54:14,253 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-10-30 10:54:14,547 Calculation Process INFO     Calculations Process Started! 
+2026-10-30 10:54:14,591 IO Process INFO     IO Process Started! 
+2026-10-30 10:54:17,730 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-10-30 10:54:17,731 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-10-30 10:54:17,731 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-10-30 10:54:19,689 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-10-30 10:54:19,814 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-10-30 10:54:19,821 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-10-30 10:54:19,825 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-10-30 10:54:19,830 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-10-30 10:54:20,022 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x00\xd8\xf2\x05\x9e' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:20,121 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x00\xd8\xf5D\\' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:20,359 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x00\xd8\xf6\x04]' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:20,428 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x00\xd8\xf6\x04]' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:20,521 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x00\xd8\xf6\x04]' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:20,621 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x00\xd8\xf6\x04]' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:20,721 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x00\xd8\xf6\x04]' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:20,821 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x00\xd8\xf6\x04]' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:20,924 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x00\xd8\xf6\x04]' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:21,021 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x00\xd8\xf6\x04]' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:21,121 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x01\x1c\xf1F\x9f' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:21,221 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x01#\x85WH' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:21,421 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x01$8\x95\t' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:21,520 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x01$9T\xc9' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:21,620 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x01$9T\xc9' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:21,720 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x01$9T\xc9' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:21,820 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x01$9T\xc9' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:21,920 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x01$9T\xc9' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:22,020 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x01$9T\xc9' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:22,124 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x01$9T\xc9' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:22,223 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x01$9T\xc9' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:22,323 MainProcess WARNING  Invalid command of:  COM6 with arguments:  b'\x01\x03\x04\xbe\x01$9T\xc9' Recieved through:  IO Parent Pipe 
+2026-10-30 10:54:22,548 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-10-30 10:54:22,671 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-10-30 10:54:22,793 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-10-30 10:54:22,794 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-10-30 10:54:22,795 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-10-30 10:54:22,836 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-10-30 10:54:22,863 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

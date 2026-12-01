@@ -1,0 +1,227 @@
+2026-10-30 12:48:10,375 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-10-30 12:48:10,380 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-10-30 12:48:10,381 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-10-30 12:48:10,386 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-10-30 12:48:10,552 Calculation Process INFO     Calculations Process Started! 
+2026-10-30 12:48:10,595 IO Process INFO     IO Process Started! 
+2026-10-30 12:48:12,620 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-10-30 12:48:12,620 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-10-30 12:48:12,621 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-10-30 12:48:14,094 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-10-30 12:48:14,216 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-10-30 12:48:14,234 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-10-30 12:48:14,239 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-10-30 12:48:14,242 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-10-30 12:48:18,550 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-10-30 12:48:18,628 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-10-30 12:48:18,633 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(8), 1, 1) 
+2026-10-30 12:48:18,716 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(8), 1, 1) 
+2026-10-30 12:48:18,832 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(8), 1, 1) 
+2026-10-30 12:48:18,934 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(8), 1, 1) 
+2026-10-30 12:48:19,032 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(8), 1, 1) 
+2026-10-30 12:48:19,132 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(8), 1, 1) 
+2026-10-30 12:48:19,233 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(8), 1, 1) 
+2026-10-30 12:48:19,335 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(8), 1, 1) 
+2026-10-30 12:48:19,432 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(8), 1, 1) 
+2026-10-30 12:48:19,533 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(8), 1, 1) 
+2026-10-30 12:48:19,632 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(8), 1, 1) 
+2026-10-30 12:48:19,732 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(8), 1, 1) 
+2026-10-30 12:48:19,833 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:19,949 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:20,048 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:20,149 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:20,249 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:20,349 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:20,448 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:20,548 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:20,648 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:20,748 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:20,849 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:20,948 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:21,049 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:21,165 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:21,265 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:21,354 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(7), 1, 1) 
+2026-10-30 12:48:21,465 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:21,557 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:21,658 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:21,759 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:21,867 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:21,965 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:22,064 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:22,165 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:22,267 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:22,382 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:22,481 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:22,582 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:22,681 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:22,781 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:22,881 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:22,981 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:23,081 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(6), 1, 1) 
+2026-10-30 12:48:23,181 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:23,281 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:23,383 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:23,498 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:23,585 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:23,698 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:23,798 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:23,898 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:23,998 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:24,097 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:24,198 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:24,297 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:24,398 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:24,499 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:24,614 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(5), 1, 1) 
+2026-10-30 12:48:24,714 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:24,814 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:24,916 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:25,014 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:25,114 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:25,214 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:25,315 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:25,414 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:25,514 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:25,616 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:25,730 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:25,831 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:25,931 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:26,031 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:26,130 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:26,231 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:26,331 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(4), 1, 1) 
+2026-10-30 12:48:26,431 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:26,531 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:26,631 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:26,732 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:26,833 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:26,948 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:27,048 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:27,148 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:27,247 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:27,347 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:27,448 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:27,547 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:27,648 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:27,747 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:27,848 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:27,949 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(3), 1, 1) 
+2026-10-30 12:48:28,064 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(2), 1, 1) 
+2026-10-30 12:48:28,164 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(2), 1, 1) 
+2026-10-30 12:48:28,264 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(2), 1, 1) 
+2026-10-30 12:48:28,364 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(2), 1, 1) 
+2026-10-30 12:48:28,464 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(2), 1, 1) 
+2026-10-30 12:48:28,564 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(2), 1, 1) 
+2026-10-30 12:48:28,584 MainProcess ERROR    The  LabJackCommander GUI Element does not support read() 
+2026-10-30 12:48:28,607 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 2 
+2026-10-30 12:48:32,719 IO Process INFO     LabJack with Device Handle: 2 Closed Sucessfully 
+2026-10-30 12:48:32,828 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-10-30 12:48:32,934 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-10-30 12:48:32,935 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-10-30 12:48:32,936 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-10-30 12:48:32,963 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-10-30 12:48:32,984 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

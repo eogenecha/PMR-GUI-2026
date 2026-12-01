@@ -1,0 +1,28 @@
+2026-11-12 15:42:31,285 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-12 15:42:31,301 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-12 15:42:31,301 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-12 15:42:31,312 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-12 15:42:31,616 Calculation Process INFO     Calculations Process Started! 
+2026-11-12 15:42:31,707 IO Process INFO     IO Process Started! 
+2026-11-12 15:42:34,430 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-12 15:42:34,431 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-12 15:42:34,431 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-12 15:42:36,223 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-11-12 15:42:36,339 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-11-12 15:42:36,350 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-11-12 15:42:36,355 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-11-12 15:42:36,360 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-11-12 15:55:45,987 MainProcess INFO     Pipe and Process for: Recorder Created Sucessfully 
+2026-11-12 15:55:46,038 MainProcess INFO     Pipe and Process for: Recorder Started Running 
+2026-11-12 15:55:46,043 MainProcess INFO     Recording :  Enabled 
+2026-11-12 15:55:46,366 Recorder   INFO     Recording Process Started! 
+2026-11-12 16:01:06,419 IO Process ERROR    LabJack read failed:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\inputoutput\labjack_commander.py", line 180, in read
+    lj_values = ljm.eReadAddresses(handle, len(registers), registers, datatypes)
+  File "C:\Users\eogen\Desktop\PMR\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 617, in eReadAddresses
+    raise LJMError(error, errAddr)
+labjack.ljm.ljm.LJMError: LJM library error code 1239 LJME_RECONNECT_FAILED
+ 
+2026-11-12 16:01:06,420 IO Process CRITICAL LabJack DISCONNECTED on handle:  1 . Check the USB cable and USB hub power 

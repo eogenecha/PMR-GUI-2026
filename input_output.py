@@ -160,6 +160,8 @@ def IO_process_loop(MainPipe: PipeConnection, logging_queue: Queue, test : bool 
         # Check the LabJack is still plugged in, updates the connected status in main. Eogene
         if got_main_init:
             LJ.check_connection()
+            if not test:
+                Serial.try_reopen()
 
         # AutoRead from the labjack
         if got_main_init and LJ.LJ_open and LJ.autoread and (time.time() - LJ.autoread_t_last) > 1/LJ.autoread_freq:

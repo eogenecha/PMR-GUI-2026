@@ -1,0 +1,12 @@
+2026-02-28 18:33:00,100 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-02-28 18:33:00,105 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-02-28 18:33:00,105 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-02-28 18:33:00,109 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-02-28 18:33:00,294 Calculation Process INFO     Calculations Process Started! 
+2026-02-28 18:33:00,331 IO Process INFO     IO Process Started! 
+2026-02-28 18:33:02,756 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-02-28 18:33:02,756 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-02-28 18:33:02,756 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-02-28 18:33:14,959 MainProcess ERROR    The  Atm CO2  Valid Range of CO2 calibration is from 400-1500ppm only 
+2026-02-28 18:33:30,003 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-02-28 18:33:30,035 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

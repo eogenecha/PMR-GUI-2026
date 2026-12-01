@@ -191,12 +191,42 @@ class MAFController(SerialDevice):
         """
 
         if not isinstance(self.device_number, int):
-            self.printer('The ', self.name, 'Pressure sensor was initialized without a valid device_number')
-            self.logger.log(self.logger.CRITICAL, 'The ', self.name, 'Pressure sensor was initialized without a valid device_number')
+            self.printer('The ', self.name, 'MAF controller sensor was initialized without a valid device_number')
+            self.logger.log(self.logger.CRITICAL, 'The ', self.name, 'MAF controller sensor was initialized without a valid device_number')
             raise Exception
         else:
-            self.default_read : list[int] = [self.device_number, 0x03, 0x00, 0x16, 0x00, 0x02]
-            #self.default_read : list[int] = [self.device_number, 0x03, 0x20, 0x02, 0x00, 0x02]
+            self.default_read : list[int] = [self.device_number, 0x03, 0xA1, 0x00, 0x00, 0x02] #Fmeasure
+
+    #-------------------------------------------------------------------------------------------------------
+    #Setpoint Property
+
+    @property
+    def setpoint(self):
+        return self._setpoint
+
+    @setpoint.setter
+    def setpoint(self, value : float):
+        self.set_setpoint(value)
+
+    @setpoint.getter
+    def setpoint(self):
+        return self._setpoint
+    #------------------------------------------------------------------------------------------------------
+    #Control Mode Property
+
+    @property
+    def control_mode(self):
+        return self._control_mode
+
+    @control_mode.setter
+    def control_mode(self, value : int):
+        self._control_mode = value
+        self.set_control_mode(value)
+
+    @control_mode.getter
+    def control_mode(self):
+        return self._control_mode
+
     #-------------------------------------------------------------------------------------------------------
     # Calibration Property
     @property
@@ -249,41 +279,31 @@ class MAFController(SerialDevice):
         # -Calibration write replies (function 0x10) also arrive here, only unpack the read reply (function 0x03)
         # +Write echoes (0x06) need no unpacking
         
-        if updated_value[1] != 0x03:
-          return
+        function_code = updated_value[1]
 
-        self.pressure = struct.unpack('>f', updated_value[3:-2])[0]
-        #if updated_value[2] == 0x04:
-            # Pressure float: device sends the low word first (1-0-3-2), so swap the words back
-            #data = updated_value[3:7]
-            #self.pressure = struct.unpack('>f', data[2:4] + data[0:2])[0]
+        if function_code == 0x03:
+            if updated_value[2] == 0x04:
+              #Fmeasure float: 
+              self.flow = struct.unpack('>f', updated_value[3:7])[0]
 
-        #elif updated_value[2] == 0x02:
-            #Calibration status reply from 0x3003
-            #cal_status = struct.unpack('>H', updated_value[3:5])[0]
-            #self._handle_calibration_status(cal_status)
+            elif updated_value[2] == 0x02:
+                #Calibration status: 
+                cal_status = struct.unpack('>H', updated_value[3:5])[0]
+                self._handle_calibration_status(cal_status) 
 
-    '''
-    def calibrate(self, calibration_value : int):
-        """ Calibrates the Pressure Serial Device to the set value
-        """
+        elif function_code == 0x10:
+            #Fsetpoint write
+            self.logger.log(self.logger.INFO, 'The', self.name, 'MAF controller setpoint was successfully written to the device', self.setpoint)
 
-        if (calibration_value < -19999) or (calibration_value > 99999):
-            self.GUI_Framework.popup_message("The Valid Range of Pressure Calibration is from -19999-99999 only", "Pressure Calibration Error:")
-            self.printer('The ', self.name, "Valid Range of calibration is from -19999-99999 only")
-            self.logger.log(self.logger.ERROR, 'The ', self.name, "Valid Range of calibration is from -19999-99999 only")
-        
-        else:
-            #bytelist = list(int(calibration_value).to_bytes(length=2, byteorder="big")) #, Byte_3, Byte_4
+            if self._cal_step_index is not None:
+                self._next_calibration_step()
 
-            bytelist = list(struct.pack('>f', calibration_value))
-
-            command = [self.device_number, 0x06, 0x00, 0x18] + bytelist #[self.device_number, 0x06, 0x00, 0x18, 0x00, 0x04] + bytelist
-            if self.bypass:
-                updated_value = self.serial_write_read(command) # No result unless bypass
-            else:
-                self.write(command)
-     '''  
+        elif function_code == 0x06:
+            #calibration mode write, control mode write, init reset write, setpoint write, device address write
+            if self._cal_step_index is not None:
+                self._next_calibration_step()
+    #UNTIL HERE
+    
     CAL_STATUS_MESSAGES = {
         0x0002 : "Reference information not received / unavailable",
         0x0003 : "Signal unstable or out of range",

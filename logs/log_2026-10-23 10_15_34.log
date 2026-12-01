@@ -1,0 +1,21 @@
+2026-10-23 10:15:34,107 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-10-23 10:15:34,129 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-10-23 10:15:34,130 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-10-23 10:15:34,144 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-10-23 10:15:34,587 Calculation Process INFO     Calculations Process Started! 
+2026-10-23 10:15:34,692 IO Process INFO     IO Process Started! 
+2026-10-23 10:15:37,831 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-10-23 10:15:37,831 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-10-23 10:15:37,831 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-10-23 10:15:39,720 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-10-23 10:15:39,839 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-10-23 10:15:39,843 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-10-23 10:15:39,847 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-10-23 10:15:52,731 IO Process CRITICAL could not open port 'COM4': OSError(22, 'The semaphore timeout period has expired.', None, 121) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-10-23 10:21:16,040 MainProcess WARNING  Pipe and Process for: IO Process Failed to Close Normally 
+Trying to kill the process, NOTE: this may corrupt communications between proceeses 
+2026-10-23 10:21:16,068 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-10-23 10:21:16,121 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

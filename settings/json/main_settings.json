@@ -365,7 +365,7 @@
             }
         },
         "Pre-F Pres": {
-            "COM_port": "COM6",
+            "COM_port": "COM11",
             "device_number": 1,
             "num_CS": 2,
             "COM_baudrate": 9600,
@@ -381,7 +381,7 @@
             }
         },
         "Post-F Pres": {
-            "COM_port": "COM5",
+            "COM_port": "COM12",
             "device_number": 2,
             "num_CS": 2,
             "COM_baudrate": 9600,

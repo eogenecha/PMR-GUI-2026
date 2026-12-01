@@ -1,0 +1,199 @@
+2026-11-11 13:21:37,972 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-11 13:21:37,983 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-11 13:21:37,984 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-11 13:21:37,996 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-11 13:21:38,302 Calculation Process INFO     Calculations Process Started! 
+2026-11-11 13:21:38,396 IO Process INFO     IO Process Started! 
+2026-11-11 13:21:41,145 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-11 13:21:41,145 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-11 13:21:41,146 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-11 13:21:42,921 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-11-11 13:21:43,040 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-11-11 13:21:43,054 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-11-11 13:21:43,058 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-11-11 13:21:43,064 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-11-11 13:21:43,264 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:43,280 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:43,373 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:43,389 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:43,485 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:43,501 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:43,596 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:43,612 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:43,708 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:43,723 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:43,821 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:43,837 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:43,932 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:43,948 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:44,041 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:44,056 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:44,150 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:44,166 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:44,266 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:44,281 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:44,375 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:44,391 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:44,492 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:44,508 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:44,603 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:44,619 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:44,715 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:44,731 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:44,830 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:44,846 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:44,940 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:44,957 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:45,055 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:45,070 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:45,165 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:45,181 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:45,276 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:45,292 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:45,390 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:45,406 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:45,507 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:45,522 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:45,620 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:45,636 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:45,744 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:45,760 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:45,853 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:45,869 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:45,964 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:45,980 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:46,075 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:46,091 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:46,187 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:46,202 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:46,298 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:46,314 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:46,425 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:46,441 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:46,537 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:46,553 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:46,638 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:46,654 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:46,844 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:46,859 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:46,960 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:46,976 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:47,084 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:47,100 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:47,197 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:47,213 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:47,297 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:47,313 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:47,503 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:47,519 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:47,613 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:47,629 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:47,721 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:47,736 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:47,833 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:47,849 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:47,944 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:47,960 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:48,056 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:48,072 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:48,165 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:48,178 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:48,270 IO Process ERROR    The Serial Device on COM Port:  COM6 Recieved Partial data back due to timeout, or the incorrect data:  b'\x01\x83\x01\x80\xf0' 
+This may be due to too fast an autoread rate 
+2026-11-11 13:21:48,286 IO Process ERROR    The Serial Device on COM Port:  COM5 Did not recieve any data back. Check if the device is powered on and correctly connected to the Serial to USB converters.
+May also be from too fast an autoread rate if data is still being recieved. 
+2026-11-11 13:21:48,318 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-11-11 13:21:48,435 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-11-11 13:21:48,543 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-11-11 13:21:48,545 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-11-11 13:21:48,546 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-11-11 13:21:48,589 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-11 13:21:48,609 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

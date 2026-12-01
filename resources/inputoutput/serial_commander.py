@@ -7,6 +7,8 @@
 #   Imports
 #---------------------------------------------------------------------------------------------------
 
+import time
+
 import serial
 
 from typing import Callable
@@ -69,8 +71,13 @@ class SerialCommand(GUIHelper):
         self.COM_to_clear_read_buffer = []
         self.COM_to_clear_write_buffer = []
 
-        self.lookup_assignment(LOOKUP_DICT)
+        #New code
+        self.serial_params : dict[str,tuple] = {} # COM_port -> setting to reopen with 
+        self.reopen_period : float = 2.0
+        self.reopen_period_t_last : float = 0.0
 
+        self.lookup_assignment(LOOKUP_DICT)
+        
     def _define_settings(self):
         """
         This is where the settings for the GUI Helper is defined so it can be modified without
@@ -105,6 +112,7 @@ class SerialCommand(GUIHelper):
         """
         
         if not self.test:
+            self.serial_params[COM_port] = (COM_baudrate, COM_bytesize, COM_parity, COM_stopbits, timeout, default_read, read_length)
             try:
                 serial_connection = serial.Serial(COM_port, baudrate=COM_baudrate, bytesize=COM_bytesize, parity=COM_parity, stopbits=COM_stopbits, timeout=timeout), default_read, read_length
                 self.serial_connections.update({COM_port : serial_connection})
@@ -128,6 +136,7 @@ class SerialCommand(GUIHelper):
         skip_delete = False
 
         if not self.test:
+            self.serial_params.pop(COM_port, None)
             try:
                 self.serial_connections[COM_port][0].close()
                 self.printer("Serial Device on COM Port: ", COM_port, "Closed Sucessfully")
@@ -176,7 +185,18 @@ class SerialCommand(GUIHelper):
         Reads the Serial Port at COM_port by sending the read command, which will default to default read in self.serial_connections if nothing is specified
         """
         if not self.test:
-            result = self.serial_connections[COM_port][0].read(num_bytes_to_read)
+            #new code
+            if COM_port not in self.serial_connections:
+                return  # Port unplugged
+
+            try:
+                result = self.serial_connections[COM_port][0].read(num_bytes_to_read)
+            except self.SERIAL_ERRORS as expt:
+                self._drop_port(COM_port, expt)
+                return
+            #end of new code
+
+            #result = self.serial_connections[COM_port][0].read(num_bytes_to_read)
             #self.printer("Result From Serial Read: ", COM_port, ":", result)
             if len(result) == num_bytes_to_read:
                 # If we got the expected number of bytes back then its good data, so we send it to main
@@ -203,20 +223,28 @@ class SerialCommand(GUIHelper):
         """
 
         if not self.test:
-            
+            if COM_port not in self.serial_connections:
+                return
             if isinstance(sent_command, type(None)):
                 command = self.serial_connections[COM_port][1]
             else:
                 command = sent_command
-            
+    
             if isinstance(num_return_bytes, type(None)):
                 return_bytes = self.serial_connections[COM_port][2]
             else: 
                 return_bytes = num_return_bytes
+
+             #New Code
+            try:
+                self.serial_connections[COM_port][0].write(command)
+            except self.SERIAL_ERRORS as expt:
+                self._drop_port(COM_port, expt)
+                return            
             
             self.current_writes.append((COM_port, return_bytes, command)) # Keep track of what we wrote so we can read from that com port later
 
-            write = self.serial_connections[COM_port][0].write(command)
+            #write = self.serial_connections[COM_port][0].write(command)
         else:
             self.printer('SerialCommander: Would have written to: ', COM_port)
                 
@@ -249,11 +277,17 @@ class SerialCommand(GUIHelper):
         clear_read_buffer clears the read buffer if there was a problem with the read so that unread bytes sitting in the
         read buffer do not get read as the response from the next loop
         """
-
+#new code
         if len(self.COM_to_clear_read_buffer):
+            #for COM_port in self.COM_to_clear_read_buffer:
+                #self.serial_connections[COM_port][0].reset_input_buffer()
             for COM_port in self.COM_to_clear_read_buffer:
-                self.serial_connections[COM_port][0].reset_input_buffer()
-
+                if COM_port not in self.serial_connections:
+                    continue
+                try:
+                    self.serial_connections[COM_port][0].reset_input_buffer()
+                except self.SERIAL_ERRORS as expt:
+                    self._drop_port(COM_port, expt)
             self.COM_to_clear_read_buffer = []
         
 
@@ -285,3 +319,36 @@ class SerialCommand(GUIHelper):
         """
 
         self.autoread_freq = read_rate
+
+    #New code
+    SERIAL_ERRORS = (serial.SerialException, OSError)
+
+    def _drop_port(self, COM_port : str, expt) -> None:
+        """
+        Only this port failed (unplugged): close it, the other keep running
+        """
+        conn = self.serial_connections.pop(COM_port, None)
+        if conn is not None:
+            try:
+                conn[0].close()
+            except Exception: pass
+            self.current_writes = [w for w in self.current_writes if w[0] != COM_port]
+            self.COM_to_clear_read_buffer = [port for port in self.COM_to_clear_read_buffer if port != COM_port]
+            self.logger.log(self.logger.CRITICAL, f"Serial Device on COM Port: {COM_port} DISCONNECTED. Exception: {expt}. Retrying every {self.reopen_period} seconds.")
+
+    def try_reopen(self):
+        """
+        Reopen any ports that have been disconnected, but no open connection (unplugged, then plugged back in)
+        """
+        if self.test or time.time() - self.reopen_period_t_last < self.reopen_period:
+            return
+        self.reopen_period_t_last = time.time()
+        for COM_port, (baudrate, bytesize, parity, stopbits, timeout, default_read, read_length ) in self.serial_params.items():
+            if COM_port in self.serial_connections:
+                continue
+            try:
+                serial_connection = serial.Serial(COM_port, baudrate=baudrate, bytesize=bytesize, parity=parity, stopbits=stopbits, timeout=timeout)
+            except self.SERIAL_ERRORS:
+                continue #Still unplugged
+            self.serial_connections[COM_port] = (serial_connection, default_read,read_length)
+            self.logger.log(self.logger.WARNING, f'Serial device on COM port {COM_port} reconnected')

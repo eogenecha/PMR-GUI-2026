@@ -1,0 +1,649 @@
+2026-03-07 16:18:12,968 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-03-07 16:18:12,972 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-03-07 16:18:12,972 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-03-07 16:18:12,977 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-03-07 16:18:13,180 Calculation Process INFO     Calculations Process Started! 
+2026-03-07 16:18:13,222 IO Process INFO     IO Process Started! 
+2026-03-07 16:18:15,532 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-03-07 16:18:15,533 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-03-07 16:18:15,533 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-03-07 16:18:17,406 IO Process CRITICAL Exception:  Traceback (most recent call last):
+  File "c:\Users\tommy\OneDrive\Carleton\Fourth Year - Year 1\MAAE 4907\Project\VSCode\GUI Update\resources\inputoutput\labjack_commander.py", line 234, in open_LJ
+    self.handle = ljm.openS(device_type, connection_type, identifier)  # T8 device, Any connection, Any identifiers
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\tommy\OneDrive\Carleton\Fourth Year - Year 1\MAAE 4907\Project\VSCode\GUI Update\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 342, in openS
+    raise LJMError(error)
+labjack.ljm.ljm.LJMError: LJM library error code 1227 LJME_DEVICE_NOT_FOUND
+ Likely could not find a Labjack to open, check the USB is plugged in on both ends and the USB Hub has power. The LabJack may also be in use by another program 
+2026-03-07 16:18:17,407 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (2004,) with values of:  (0,) 
+2026-03-07 16:18:17,407 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (2005,) with values of:  (0,) 
+2026-03-07 16:18:17,408 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44920, 44921, 44924, 44920, 44012, 44112, 44312, 44212, 44012) with values of:  (0, np.int64(256), np.uint16(51651), 1, 0, 0, np.uint16(25825), 2, 1) 
+2026-03-07 16:18:17,408 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (40006, 9006, 9306, 9606, 10206, 10506) with values of:  (0.075, 22, 1, 60052, 1.0, 0.0) 
+2026-03-07 16:18:17,408 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (40004, 9004, 9304, 9604, 10204, 10504) with values of:  (0.075, 22, 1, 60052, 1.0, 0.0) 
+2026-03-07 16:18:17,427 IO Process INFO     Serial Device on COM Port:  COM3 Opened Sucessfully 
+2026-03-07 16:18:17,439 IO Process INFO     Serial Device on COM Port:  COM5 Opened Sucessfully 
+2026-03-07 16:18:17,442 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-03-07 16:18:17,447 IO Process INFO     Serial Device on COM Port:  COM4 Opened Sucessfully 
+2026-03-07 16:18:17,447 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,449 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have written to:  (44910, 44911, 44914, 44910, 44014, 44114, 44314, 44214, 44014) with values of:  (0, np.int64(256), np.uint16(19), 1, 0, 0, np.uint16(19), 1, 1) 
+2026-03-07 16:18:17,464 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,481 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,499 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,516 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,533 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,551 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,568 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,585 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,602 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,619 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,636 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,653 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,670 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,687 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,704 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,721 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,738 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,756 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,773 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,790 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,807 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,824 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,842 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,858 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,875 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,892 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,910 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,927 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,944 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,961 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,978 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:17,995 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,012 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,029 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,046 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,063 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,080 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,097 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,115 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,132 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,149 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,166 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,183 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,200 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,217 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,234 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,252 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,269 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,286 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,303 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,320 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,339 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,357 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,374 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,391 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,408 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,426 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,443 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,460 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,477 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,494 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,511 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,529 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,546 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,563 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,580 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,597 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,614 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,631 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,648 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,665 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,682 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,699 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,716 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,733 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,750 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,767 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,784 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,801 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,818 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,835 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,852 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,869 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,886 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,904 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,921 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,938 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,955 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,972 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:18,989 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,006 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,023 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,040 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,058 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,075 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,092 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,109 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,126 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,143 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,160 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,177 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,194 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,211 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,228 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,245 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,262 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,279 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,296 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,313 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,330 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,347 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,364 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,381 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,398 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,415 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,432 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,449 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,466 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,484 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,501 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,518 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,535 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,552 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,569 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,586 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,603 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,620 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,637 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,654 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,671 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,688 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,705 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,722 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,739 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,756 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,774 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,791 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,808 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,825 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,842 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,859 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,877 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,894 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,911 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,928 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,945 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,962 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,979 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:19,996 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,014 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,031 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,048 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,065 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,082 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,099 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,116 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,133 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,150 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,167 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,184 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,201 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,218 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,235 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,252 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,269 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,286 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,303 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,320 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,337 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,354 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,371 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,388 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,405 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,422 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,439 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,456 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,473 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,490 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,507 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,524 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,541 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,558 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,575 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,592 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,609 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,626 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,643 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,660 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,677 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,694 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,711 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,728 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,746 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,763 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,780 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,797 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,814 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,831 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,849 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,866 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,882 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,899 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,916 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,933 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,950 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,967 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:20,984 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,001 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,018 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,035 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,052 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,069 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,088 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,105 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,122 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,139 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,156 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,173 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,190 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,208 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,225 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,242 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,259 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,276 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,293 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,310 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,327 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,344 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,361 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,378 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,395 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,412 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,429 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,446 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,463 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,480 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,498 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,515 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,532 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,549 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,566 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,583 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,600 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,618 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,635 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,652 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,669 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,686 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,703 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,721 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,738 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,755 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,772 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,789 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,806 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,823 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,840 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,857 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,874 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,891 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,908 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,925 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,942 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,959 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,976 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:21,993 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,010 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,027 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,044 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,061 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,078 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,096 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,113 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,130 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,147 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,164 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,181 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,199 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,216 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,233 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,250 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,268 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,285 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,302 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,319 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,336 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,353 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,370 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,387 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,404 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,421 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,438 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,456 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,473 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,490 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,507 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,524 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,542 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,559 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,576 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,593 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,610 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,627 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,740 IO Process INFO     Serial Device on COM Port:  COM3 Closed Sucessfully 
+2026-03-07 16:18:22,846 IO Process INFO     Serial Device on COM Port:  COM5 Closed Sucessfully 
+2026-03-07 16:18:22,847 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-03-07 16:18:22,848 IO Process INFO     Serial Device on COM Port:  COM4 Closed Sucessfully 
+2026-03-07 16:18:22,848 IO Process INFO     LabJack is Disconnected, run the LJ_open() function to connect
+LabJack: Would have read from:  [0, 14, 12, 10, 2003, 2, 8, 6, 7006, 4, 7004, 2800] 
+2026-03-07 16:18:22,878 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-03-07 16:18:22,896 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

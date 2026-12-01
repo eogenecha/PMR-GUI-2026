@@ -1,0 +1,61 @@
+2026-10-23 10:29:34,748 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-10-23 10:29:34,765 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-10-23 10:29:34,766 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-10-23 10:29:34,779 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-10-23 10:29:35,058 Calculation Process INFO     Calculations Process Started! 
+2026-10-23 10:29:35,140 IO Process INFO     IO Process Started! 
+2026-10-23 10:29:37,961 MainProcess WARNING  Exception:  Traceback (most recent call last):
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\utilities\settings.py", line 97, in load_settings
+    setattr(self.class_groups[obj_instance_name], attr, val)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\eogen\Desktop\PMR\GUI Update\resources\GUI\elements\serial.py", line 181, in COM_port
+    del self.serial_lookup_dict[self._COM_port]
+        ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'COM5'
+ 
+Class: Pre-F Pres may not exist in the current scope but is saved in the json file, manually delete it from the json file or save the current settings 
+2026-10-23 10:29:37,963 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-10-23 10:29:37,963 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-10-23 10:29:37,963 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-10-23 10:29:39,796 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-10-23 10:29:39,912 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-10-23 10:29:39,926 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-10-23 10:29:39,930 IO Process INFO     Serial Device on COM Port:  COM6 Opened Sucessfully 
+2026-10-23 10:29:40,015 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:40,116 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:40,218 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:40,319 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:40,421 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:40,523 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:40,624 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:40,726 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:40,827 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:40,928 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:41,029 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:41,131 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:41,314 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:41,415 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:41,516 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:41,618 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:41,719 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:41,820 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:41,921 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:42,023 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:42,124 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:42,225 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:42,327 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:42,428 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:42,529 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:42,713 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:42,815 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:42,916 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-10-23 10:29:42,955 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-10-23 10:29:43,069 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-10-23 10:29:43,183 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-10-23 10:29:43,184 IO Process INFO     Serial Device on COM Port:  COM6 Closed Sucessfully 
+2026-10-23 10:29:43,185 IO Process CRITICAL 'COM5' 
+Note: Likely COM Port attempting to close does not exist, this can occour on initialization from multiple initializations of the COM port from loading settings 
+2026-10-23 10:29:43,234 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-10-23 10:29:43,266 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

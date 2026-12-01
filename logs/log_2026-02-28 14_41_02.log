@@ -1,0 +1,12 @@
+2026-02-28 14:41:01,966 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-02-28 14:41:01,971 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-02-28 14:41:01,971 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-02-28 14:41:01,976 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-02-28 14:41:02,169 Calculation Process INFO     Calculations Process Started! 
+2026-02-28 14:41:02,209 IO Process INFO     IO Process Started! 
+2026-02-28 14:41:02,217 Calculation Process WARNING  Invalid command of:  1111 with arguments:  ('Hello this is IO Process :)',) Recieved through:  IO to Cal Pipe 
+2026-02-28 14:41:04,415 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-02-28 14:41:04,416 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-02-28 14:41:04,416 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-02-28 14:41:05,887 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-02-28 14:41:05,931 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 

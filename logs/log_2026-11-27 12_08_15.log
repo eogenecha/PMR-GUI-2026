@@ -1,0 +1,596 @@
+2026-11-27 12:08:14,524 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-27 12:08:14,536 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-27 12:08:14,537 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-27 12:08:14,557 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-27 12:08:14,519 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-27 12:08:14,536 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-27 12:08:14,538 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-27 12:08:14,556 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-27 12:08:15,170 Calculation Process INFO     Calculations Process Started! 
+2026-11-27 12:08:14,533 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-27 12:08:14,545 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-27 12:08:14,548 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-27 12:08:14,559 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-27 12:08:15,166 Calculation Process INFO     Calculations Process Started! 
+2026-11-27 12:08:14,521 MainProcess INFO     Pipe and Process for: Calculation Process Created Sucessfully 
+2026-11-27 12:08:14,532 MainProcess INFO     Pipe and Process for: Calculation Process Started Running 
+2026-11-27 12:08:14,532 MainProcess INFO     Pipe and Process for: IO Process Created Sucessfully 
+2026-11-27 12:08:14,545 MainProcess INFO     Pipe and Process for: IO Process Started Running 
+2026-11-27 12:08:15,220 Calculation Process INFO     Calculations Process Started! 
+2026-11-27 12:08:15,302 Calculation Process INFO     Calculations Process Started! 
+2026-11-27 12:08:15,375 IO Process INFO     IO Process Started! 
+2026-11-27 12:08:15,430 IO Process INFO     IO Process Started! 
+2026-11-27 12:08:15,431 IO Process INFO     IO Process Started! 
+2026-11-27 12:08:15,492 IO Process INFO     IO Process Started! 
+2026-11-27 12:08:22,741 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-27 12:08:22,743 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-27 12:08:22,743 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-27 12:08:23,061 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-27 12:08:23,067 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-27 12:08:23,116 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-27 12:08:23,130 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-27 12:08:23,137 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-27 12:08:23,368 MainProcess ERROR    The  PD Motor GUI Element does not support add_read() 
+2026-11-27 12:08:23,374 MainProcess ERROR    The  SerialCommander GUI Element does not support add_read() 
+2026-11-27 12:08:23,072 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-27 12:08:23,388 MainProcess ERROR    The  Recorder GUI Element does not support add_read() 
+2026-11-27 12:08:28,858 IO Process INFO     Opened a LabJack with Device type: 8, Connection type: 1,
+Serial number: 480010787, IP address: 0.0.0.0, Port: 0,
+Max bytes per MB: 512, Handle: 1 
+2026-11-27 12:08:28,863 MainProcess WARNING  Pipe and Process for: IO Process Failed to Close Normally 
+Trying to kill the process, NOTE: this may corrupt communications between proceeses 
+2026-11-27 12:08:28,895 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-27 12:08:28,924 IO Process CRITICAL Exception:  Traceback (most recent call last):
+  File "c:\Users\eogen\Documents\GitHub\PMR-GUI-2026\resources\inputoutput\labjack_commander.py", line 350, in open_LJ
+    self.handle = ljm.openS(device_type, connection_type, identifier)  # T8 device, Any connection, Any identifiers
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\eogen\Documents\GitHub\PMR-GUI-2026\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 342, in openS
+    raise LJMError(error)
+labjack.ljm.ljm.LJMError: LJM library error code 1230 LJME_DEVICE_CURRENTLY_CLAIMED_BY_ANOTHER_PROCESS: process 'python.exe' (pid 181764) has claimed USB connection to LJM_dtT8 with serial# 480010787 named LabJack-T8-Capstone
+ Likely could not find a Labjack to open, check the USB is plugged in on both ends and the USB Hub has power. The LabJack may also be in use by another program 
+2026-11-27 12:08:28,936 IO Process INFO     Serial Device on COM Port:  COM7 Opened Sucessfully 
+2026-11-27 12:08:28,946 IO Process INFO     Serial Device on COM Port:  COM8 Opened Sucessfully 
+2026-11-27 12:08:28,948 IO Process CRITICAL could not open port 'COM6': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-11-27 12:08:28,948 IO Process CRITICAL could not open port 'COM5': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-11-27 12:08:28,950 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:28,951 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:28,960 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 
+2026-11-27 12:08:28,977 IO Process CRITICAL could not open port 'COM7': PermissionError(13, 'Access is denied.', None, 5) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-11-27 12:08:28,978 IO Process CRITICAL could not open port 'COM8': PermissionError(13, 'Access is denied.', None, 5) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-11-27 12:08:28,980 IO Process CRITICAL could not open port 'COM6': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-11-27 12:08:28,981 IO Process CRITICAL could not open port 'COM5': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-11-27 12:08:29,052 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,052 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,078 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:29,080 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:29,082 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,083 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,155 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,156 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,191 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:29,199 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:29,200 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,210 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,258 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,259 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,360 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,361 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,430 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:29,431 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:29,431 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,432 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,463 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,463 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,532 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:29,533 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:29,533 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,534 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,570 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,572 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,637 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:29,642 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:29,644 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,647 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,676 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,677 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,750 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:29,752 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:29,753 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,754 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,779 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,780 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,871 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:29,872 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:29,875 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,875 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,882 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,883 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,982 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:29,984 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:29,986 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,988 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:29,990 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:29,990 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,090 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,092 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,092 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,093 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,093 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,094 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,194 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,195 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,195 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,196 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,196 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,197 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,278 IO Process CRITICAL Exception:  Traceback (most recent call last):
+  File "c:\Users\eogen\Documents\GitHub\PMR-GUI-2026\resources\inputoutput\labjack_commander.py", line 350, in open_LJ
+    self.handle = ljm.openS(device_type, connection_type, identifier)  # T8 device, Any connection, Any identifiers
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\eogen\Documents\GitHub\PMR-GUI-2026\.venv\Lib\site-packages\labjack\ljm\ljm.py", line 342, in openS
+    raise LJMError(error)
+labjack.ljm.ljm.LJMError: LJM library error code 1230 LJME_DEVICE_CURRENTLY_CLAIMED_BY_ANOTHER_PROCESS: process 'python.exe' (pid 181764) has claimed USB connection to LJM_dtT8 with serial# 480010787 named LabJack-T8-Capstone
+ Likely could not find a Labjack to open, check the USB is plugged in on both ends and the USB Hub has power. The LabJack may also be in use by another program 
+2026-11-27 12:08:30,280 IO Process CRITICAL could not open port 'COM7': PermissionError(13, 'Access is denied.', None, 5) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-11-27 12:08:30,281 IO Process CRITICAL could not open port 'COM8': PermissionError(13, 'Access is denied.', None, 5) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-11-27 12:08:30,282 IO Process CRITICAL could not open port 'COM6': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-11-27 12:08:30,283 IO Process CRITICAL could not open port 'COM5': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2) 
+Note: COM Port does likely not exist check device manager to determine which COM ports to use 
+2026-11-27 12:08:30,284 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,285 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,287 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,287 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,297 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,297 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,391 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,394 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,399 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,400 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,400 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,404 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,404 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,411 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,412 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,420 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,503 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,503 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,507 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,511 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,515 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,515 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,524 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,533 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,534 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,535 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,605 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,607 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,617 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,619 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,621 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,622 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,637 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,642 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,645 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,648 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,709 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,709 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,724 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,725 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,726 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,726 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,751 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,757 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,760 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,761 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,813 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,813 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,827 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,827 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,827 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,828 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,862 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,864 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,864 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,864 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,918 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,918 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,934 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,936 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,938 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,939 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:30,965 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:30,967 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:30,969 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:30,970 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,022 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,022 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,041 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,042 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,043 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,044 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,072 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,073 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,073 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,074 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,123 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,124 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,145 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,145 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,146 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,146 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,178 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,179 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,180 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,181 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,225 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,226 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,252 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,253 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,254 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,255 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,286 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,286 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,287 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,289 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,327 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,327 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,356 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,357 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,357 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,358 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,389 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,390 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,390 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,391 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,428 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,429 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,458 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,459 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,461 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,461 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,494 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,495 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,496 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,497 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,530 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,530 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,562 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,563 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,564 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,564 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,597 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,599 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,599 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,600 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,631 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,632 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,665 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,666 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,666 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,667 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,701 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,702 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,703 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,703 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,732 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,733 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,767 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,768 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,768 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,769 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,803 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,804 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,805 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,806 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,834 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,834 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,870 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,871 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,871 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,872 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,935 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,936 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,973 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,974 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,974 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,975 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:31,989 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:31,989 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:31,990 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:31,990 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,037 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,037 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,075 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,076 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,076 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,077 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,092 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,093 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,093 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,094 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,138 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,139 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,178 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,179 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,180 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,180 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,195 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,196 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,196 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,197 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,240 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,240 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,281 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,281 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,282 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,282 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,300 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,301 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,301 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,302 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,341 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,341 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,383 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,384 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,384 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,385 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,402 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,403 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,403 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,404 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,444 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,444 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,486 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,486 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,487 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,488 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,505 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,506 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,506 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,507 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,545 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,546 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,593 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,598 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,605 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,613 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,617 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,629 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,641 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,648 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,649 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,649 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,717 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,718 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,724 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,729 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,750 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,750 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,750 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,750 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,751 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,752 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,830 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,831 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,831 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,831 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,852 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,852 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,852 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,853 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,854 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,854 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,932 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:32,933 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:32,933 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,934 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:32,953 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:32,954 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,034 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,034 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,035 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,035 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,038 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,038 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,038 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,039 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,055 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,055 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,136 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,136 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,137 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,137 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,142 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,143 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,143 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,144 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,156 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,157 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,238 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,240 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,241 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,242 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,244 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,246 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,247 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,248 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,258 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,258 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,342 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,343 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,343 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,343 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,348 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,349 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,350 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,350 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,359 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,359 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,444 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,445 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,445 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,445 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,451 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,451 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,452 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,453 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,460 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,461 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,546 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,546 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,546 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,547 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,553 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,554 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,555 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,555 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,562 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,562 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,647 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,648 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,649 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,649 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,656 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,656 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,657 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,657 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,663 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,664 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,750 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,750 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,750 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,751 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,758 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,758 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,759 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,759 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,782 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-11-27 12:08:33,851 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,851 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,852 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,852 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,860 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,861 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,861 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,861 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,889 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-11-27 12:08:33,890 IO Process CRITICAL 'COM6' 
+Note: Likely COM Port attempting to close does not exist, this can occour on initialization from multiple initializations of the COM port from loading settings 
+2026-11-27 12:08:33,890 IO Process CRITICAL 'COM5' 
+Note: Likely COM Port attempting to close does not exist, this can occour on initialization from multiple initializations of the COM port from loading settings 
+2026-11-27 12:08:33,890 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,890 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,891 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,891 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,952 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,953 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,953 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,953 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:33,962 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:33,963 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:33,963 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:33,964 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,053 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:34,054 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:34,054 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,054 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,101 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-27 12:08:34,147 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:34,148 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:34,149 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,149 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,155 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:34,156 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:34,156 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,157 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,176 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 
+2026-11-27 12:08:34,250 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:34,250 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:34,251 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,251 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,258 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:34,259 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:34,259 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,260 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,290 IO Process WARNING  Serial device on COM port COM7 reconnected 
+2026-11-27 12:08:34,301 IO Process WARNING  Serial device on COM port COM8 reconnected 
+2026-11-27 12:08:34,352 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:34,353 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:34,354 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,354 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,361 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,361 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,454 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:34,455 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:34,455 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,456 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,462 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,462 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,556 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:34,557 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:34,558 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,558 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,563 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,564 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,658 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:34,659 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:34,660 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,660 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,665 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,665 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,761 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:34,761 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:34,762 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,762 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,766 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,767 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,863 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:34,864 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:34,864 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,865 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,868 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,868 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:34,965 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:34,966 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:34,966 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:34,966 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:35,017 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-11-27 12:08:35,067 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:35,067 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:35,067 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:35,067 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:35,128 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-11-27 12:08:35,128 IO Process CRITICAL 'COM6' 
+Note: Likely COM Port attempting to close does not exist, this can occour on initialization from multiple initializations of the COM port from loading settings 
+2026-11-27 12:08:35,129 IO Process CRITICAL 'COM5' 
+Note: Likely COM Port attempting to close does not exist, this can occour on initialization from multiple initializations of the COM port from loading settings 
+2026-11-27 12:08:35,129 IO Process ERROR    SerialCommander: COM Port: COM7  does not exist to autowrite to 
+2026-11-27 12:08:35,130 IO Process ERROR    SerialCommander: COM Port: COM8  does not exist to autowrite to 
+2026-11-27 12:08:35,130 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:35,131 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:35,169 IO Process WARNING  Serial device on COM port COM7 reconnected 
+2026-11-27 12:08:35,180 IO Process WARNING  Serial device on COM port COM8 reconnected 
+2026-11-27 12:08:35,228 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-27 12:08:35,267 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:35,267 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:35,290 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 
+2026-11-27 12:08:35,368 IO Process ERROR    SerialCommander: COM Port: COM6  does not exist to autowrite to 
+2026-11-27 12:08:35,369 IO Process ERROR    SerialCommander: COM Port: COM5  does not exist to autowrite to 
+2026-11-27 12:08:35,496 IO Process INFO     LabJack with Device Handle: 1 Closed Sucessfully 
+2026-11-27 12:08:35,608 IO Process INFO     Serial Device on COM Port:  COM7 Closed Sucessfully 
+2026-11-27 12:08:35,721 IO Process INFO     Serial Device on COM Port:  COM8 Closed Sucessfully 
+2026-11-27 12:08:35,722 IO Process CRITICAL 'COM6' 
+Note: Likely COM Port attempting to close does not exist, this can occour on initialization from multiple initializations of the COM port from loading settings 
+2026-11-27 12:08:35,722 IO Process CRITICAL 'COM5' 
+Note: Likely COM Port attempting to close does not exist, this can occour on initialization from multiple initializations of the COM port from loading settings 
+2026-11-27 12:08:35,780 MainProcess INFO     Pipe and Process for: IO Process Closed Sucessfully 
+2026-11-27 12:08:35,804 MainProcess INFO     Pipe and Process for: Calculation Process Closed Sucessfully 
